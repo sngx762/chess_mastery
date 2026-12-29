@@ -92,7 +92,10 @@ with sync_playwright() as playwright:
         favs = int(page.locator("#favCount").inner_text())
         page.locator('[data-lang="en"]').click()
         assert page.evaluate("document.documentElement.lang") == "en"
+        assert page.title().startswith("ChessTrave")
         assert "atlas of chess openings" in page.title()
+        assert "ChessTrave" in page.locator(".brand").inner_text()
+        assert "ChessTrave" in page.locator(".site-footer").inner_text()
         assert page.locator("#resultCount").inner_text() == "Found: 1 variant"
         assert page.locator("#favoritesNav").get_attribute("aria-label") == (
             f"Favorites: {favs} variant" + ("s" if favs != 1 else "")
@@ -135,6 +138,8 @@ with sync_playwright() as playwright:
         assert page.locator("#favCount").inner_text() == str(favs)
         page.locator('[data-lang="ru"]').click()
         assert page.evaluate("document.documentElement.lang") == "ru"
+        assert page.title().startswith("Ход конём")
+        assert "Ход конём" in page.locator(".brand").inner_text()
         assert page.locator("#resultCount").inner_text() == "Найдено: 258 вариантов"
         page.locator("#reset").click()
         assert not errors, errors

@@ -4,7 +4,7 @@
 
 Это **не игровой движок и не онлайн-игра** — здесь нельзя ходить в ответ. Проект сделан как справочник: открываете дебют и листаете последовательность ходов, смотря, как меняется позиция.
 
-**Онлайн:** https://sngx.dpdns.org (ранее — `chess-mastery.netlify.app`)
+**Онлайн:** https://sngx.dpdns.org · https://chesstrave.netlify.app (английское имя проекта — **ChessTrave**, в русской версии остаётся «Ход конём»)
 
 > **TL;DR (EN):** a static, framework-free chess opening atlas — 258 lines with SAN moves, ECO codes, plain-language explanations and FEN positions. Catalog with search, filters, favourites and a board viewer. The whole interface is bilingual (RU/EN, switch in the header or `?lang=en`). No engine, no build step, no external assets.
 
@@ -113,6 +113,7 @@ python3 -m http.server 4173
 - переключатель `RU | EN` в шапке; выбор сохраняется в `localStorage` (ключ `hod-konyom-lang`) и попадает в адресную строку как `?lang=en`, так что ссылку можно расшарить;
 - интерфейс: словарь `UI = { ru: {...}, en: {...} }` в `app.js` (99 строк на язык) + атрибуты `data-i18n` / `data-i18n-aria` / `data-i18n-placeholder` в `index.html`; узлы вроде `<html lang>`, `<title>`, `description`, `og:*` тоже перезаписываются;
 - названия дебютов уже были в `openings.json` в поле `en`;
+- бренд в английской версии — **ChessTrave** (`UI.en.brand`), в русской остаётся «Ход конём» (`UI.ru.brand`);
 - тексты (`desc`, `ideas`, `spotlight`, заметки) вынесены в `openings.en.json` — словарь `{"<id>": {"desc", "ideas", "spotlight", "noteTitle", "noteText"}}` на те же 258 id.
 
 В английском режиме название на карточке — английское, а русское остаётся подписью (в русской версии наоборот — зеркально). Поиск и в русском, и в английском режиме сразу ищет по обоим языкам.

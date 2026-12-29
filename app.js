@@ -126,15 +126,15 @@ const UI = {
   },
   en: {
     htmlLang: "en",
-    docTitle: "Knight's Move — an atlas of chess openings",
+    docTitle: "ChessTrave — an atlas of chess openings",
     metaDescription:
-      "Chess openings and lines with moves, ECO codes, explanations and an interactive board.",
-    ogTitle: "Knight's Move — an atlas of chess openings",
+      "ChessTrave: chess openings and lines with moves, ECO codes, explanations and an interactive board.",
+    ogTitle: "ChessTrave — an atlas of chess openings",
     ogDescription:
-      "Study chess openings move by move, find lines and keep your favourites.",
-    brand: "Knight's Move",
-    brandSub: "Chess atlas",
-    brandAria: "Knight's Move — back to top",
+      "A bilingual (RU/EN) chess openings atlas: study lines move by move, search by name or ECO and keep your favourites.",
+    brand: "ChessTrave",
+    brandSub: "Chess openings atlas",
+    brandAria: "ChessTrave — back to top",
     navCatalog: "Catalog",
     navGambits: "Gambits",
     navFavorites: "Favorites",
@@ -171,7 +171,7 @@ const UI = {
     emptyText: "Try another name or reset the filters.",
     emptyButton: "Show all openings",
     loadMore: "Show more",
-    footerBrand: "Knight's Move",
+    footerBrand: "ChessTrave",
     footerSub: "Chess openings and lines",
     loadError: "Could not load the catalog",
     loadErrorText:
