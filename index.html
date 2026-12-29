@@ -14,6 +14,9 @@
       content="Изучайте шахматные дебюты по ходам, находите варианты и сохраняйте избранное."
     />
     <meta property="og:type" content="website" />
+    <link rel="alternate" hreflang="ru" href="./" />
+    <link rel="alternate" hreflang="en" href="./?lang=en" />
+    <link rel="alternate" hreflang="x-default" href="./" />
     <link rel="icon" type="image/svg+xml" href="favicon.svg" />
     <link rel="stylesheet" href="style.css" />
     <title>Ход конём — атлас шахматных дебютов</title>
@@ -21,16 +24,29 @@
   <body>
     <header class="site-header">
       <div class="header-inner">
-        <a class="brand" href="#home" aria-label="Ход конём — на главную">
+        <a
+          class="brand"
+          href="#home"
+          aria-label="Ход конём — на главную"
+          data-i18n-aria="brandAria"
+        >
           <span class="brand-mark" aria-hidden="true">♞</span>
-          <span>Ход конём <small>Шахматный атлас</small></span>
+          <span
+            ><span data-i18n="brand">Ход конём</span>
+            <small data-i18n="brandSub">Шахматный атлас</small></span
+          >
         </a>
-        <nav class="navigation" aria-label="Основная навигация">
-          <a href="#catalog">Каталог</a>
-          <a href="#gambits">Гамбиты</a>
+        <nav class="navigation" aria-label="Основная навигация" data-i18n-aria="navAria">
+          <a href="#catalog" data-i18n="navCatalog">Каталог</a>
+          <a href="#gambits" data-i18n="navGambits">Гамбиты</a>
           <button id="favoritesNav" type="button">
-            Избранное <span id="favCount">0</span>
+            <span data-i18n="navFavorites">Избранное</span>
+            <span id="favCount">0</span>
           </button>
+          <div class="lang-switch" role="group" aria-label="Язык интерфейса" data-i18n-aria="langAria">
+            <button type="button" data-lang="ru" aria-pressed="true">RU</button>
+            <button type="button" data-lang="en" aria-pressed="false">EN</button>
+          </div>
         </nav>
       </div>
     </header>
@@ -38,30 +54,33 @@
     <main id="home" class="page">
       <section class="hero" id="hero" aria-labelledby="pageTitle">
         <div class="hero-copy">
-          <p class="hero-kicker">Шахматная библиотека</p>
-          <h1 id="pageTitle">Атлас шахматных <span>дебютов</span></h1>
-          <p class="hero-lead" id="introText">
+          <p class="hero-kicker" data-i18n="heroKicker">Шахматная библиотека</p>
+          <h1 id="pageTitle">
+            <span class="plain" data-i18n="heroTitleA">Атлас шахматных</span>
+            <span data-i18n="heroTitleB">дебютов</span>
+          </h1>
+          <p class="hero-lead" id="introText" data-i18n="heroLead">
             Шахматные дебюты с ходами, ECO-кодами и пояснениями. Ищите варианты,
             изучайте позиции и сохраняйте избранное.
           </p>
           <div class="hero-actions">
-            <a class="hero-button primary" href="#catalog">Открыть каталог</a>
-            <a class="hero-button secondary" href="#gambits">Гамбиты</a>
+            <a class="hero-button primary" href="#catalog" data-i18n="heroOpen"
+              >Открыть каталог</a
+            >
+            <a class="hero-button secondary" href="#gambits" data-i18n="heroGambits"
+              >Гамбиты</a
+            >
           </div>
-          <div class="quick-links" aria-label="Популярные разделы">
-            <button type="button" data-quick="Лондон">
-              Лондонская система
-            </button>
-            <button type="button" data-quick="Каро-Канн">Каро-Канн</button>
-            <button type="button" data-quick="Ферзевый гамбит">
-              Ферзевый гамбит
-            </button>
-            <button type="button" data-quick="Сицилианская">
-              Сицилианская
-            </button>
-            <button type="button" data-quick="Alien и Martian">
-              Alien и Martian
-            </button>
+          <div
+            class="quick-links"
+            aria-label="Популярные разделы"
+            data-i18n-aria="quickAria"
+          >
+            <button type="button" data-i18n="quickLondon">Лондонская система</button>
+            <button type="button" data-i18n="quickCaro">Каро-Канн</button>
+            <button type="button" data-i18n="quickQueen">Ферзевый гамбит</button>
+            <button type="button" data-i18n="quickSicilian">Сицилианская</button>
+            <button type="button" data-i18n="quickAlien">Alien и Martian</button>
           </div>
         </div>
         <div class="hero-visual" aria-hidden="true">
@@ -72,10 +91,12 @@
       <section class="gambit-band" id="gambits" aria-labelledby="gambitsTitle">
         <div class="gambit-heading">
           <div>
-            <h2 id="gambitsTitle">Гамбиты</h2>
-            <p>Жертва материала ради инициативы и атаки.</p>
+            <h2 id="gambitsTitle" data-i18n="gambitsTitle">Гамбиты</h2>
+            <p data-i18n="gambitsLead">Жертва материала ради инициативы и атаки.</p>
           </div>
-          <button type="button" id="showGambits">Все гамбиты</button>
+          <button type="button" id="showGambits" data-i18n="showAllGambits">
+            Все гамбиты
+          </button>
         </div>
         <div class="gambit-strip" id="gambitStrip"></div>
       </section>
@@ -83,29 +104,32 @@
       <section class="catalog" id="catalog" aria-labelledby="catalogTitle">
         <div class="catalog-heading">
           <div>
-            <h2 id="catalogTitle">Каталог дебютов</h2>
-            <p>Выберите позицию, чтобы разобрать её по ходам.</p>
+            <h2 id="catalogTitle" data-i18n="catalogTitle">Каталог дебютов</h2>
+            <p data-i18n="catalogLead">
+              Выберите позицию, чтобы разобрать её по ходам.
+            </p>
           </div>
         </div>
 
         <div class="controls">
           <label class="search">
             <span class="search-icon" aria-hidden="true">⌕</span>
-            <span class="sr-only">Поиск по каталогу</span>
+            <span class="sr-only" data-i18n="searchLabel">Поиск по каталогу</span>
             <input
               id="search"
               type="search"
               placeholder="Название, ход или код ECO"
+              data-i18n-placeholder="searchPlaceholder"
               autocomplete="off"
             />
             <kbd aria-hidden="true">/</kbd>
           </label>
           <label class="select-wrap">
-            <span class="sr-only">Сторона</span>
+            <span class="sr-only" data-i18n="sideLabel">Сторона</span>
             <select id="colorFilter">
-              <option value="">Любая сторона</option>
-              <option value="White">За белых</option>
-              <option value="Black">За чёрных</option>
+              <option value="" data-i18n="anySide">Любая сторона</option>
+              <option value="White" data-i18n="whiteSide">За белых</option>
+              <option value="Black" data-i18n="blackSide">За чёрных</option>
             </select>
           </label>
           <button
@@ -113,24 +137,36 @@
             class="favorites-filter"
             type="button"
             aria-pressed="false"
+            data-i18n="favFilter"
           >
             ♡ Избранное
           </button>
         </div>
 
-        <div class="chips" id="chips" aria-label="Разделы каталога"></div>
+        <div
+          class="chips"
+          id="chips"
+          aria-label="Разделы каталога"
+          data-i18n-aria="chipsAria"
+        ></div>
         <div class="results-bar">
           <span id="resultCount" aria-live="polite"></span>
-          <button id="reset" type="button">Сбросить фильтры</button>
+          <button id="reset" type="button" data-i18n="resetButton">
+            Сбросить фильтры
+          </button>
         </div>
         <div id="cards" class="cards"></div>
         <div id="empty" class="empty" hidden>
-          <h3>Ничего не найдено</h3>
-          <p>Попробуйте другое название или сбросьте фильтры.</p>
-          <button id="emptyReset" type="button">Показать все дебюты</button>
+          <h3 data-i18n="emptyTitle">Ничего не найдено</h3>
+          <p data-i18n="emptyText">
+            Попробуйте другое название или сбросьте фильтры.
+          </p>
+          <button id="emptyReset" type="button" data-i18n="emptyButton">
+            Показать все дебюты
+          </button>
         </div>
         <div class="more-wrap">
-          <button id="loadMore" class="load-more" type="button">
+          <button id="loadMore" class="load-more" type="button" data-i18n="loadMore">
             Показать ещё
           </button>
         </div>
@@ -139,7 +175,8 @@
 
     <footer class="site-footer">
       <div class="footer-inner">
-        <span>Ход конём</span><span>Шахматные дебюты и варианты</span>
+        <span data-i18n="footerBrand">Ход конём</span
+        ><span data-i18n="footerSub">Шахматные дебюты и варианты</span>
       </div>
     </footer>
 
@@ -156,6 +193,7 @@
           type="button"
           data-close
           aria-label="Закрыть окно"
+          data-i18n-aria="closeAria"
         >
           ×
         </button>
@@ -163,9 +201,14 @@
           <span id="modalEco"></span><span id="modalCat"></span>
         </div>
         <div class="modal-layout">
-          <section class="board-side" aria-label="Доска и управление ходами">
+          <section
+            class="board-side"
+            aria-label="Доска и управление ходами"
+            data-i18n-aria="boardSideAria"
+          >
             <div class="board-heading">
-              <span>Позиция на доске</span><span id="moveLabel"></span>
+              <span data-i18n="positionLabel">Позиция на доске</span
+              ><span id="moveLabel"></span>
             </div>
             <div
               id="board"
@@ -174,27 +217,56 @@
               aria-label="Шахматная доска"
             ></div>
             <div class="board-actions">
-              <button id="flipBoard" type="button" aria-pressed="false">
+              <button
+                id="flipBoard"
+                type="button"
+                aria-pressed="false"
+                data-i18n="flipBoard"
+              >
                 Повернуть доску
               </button>
               <span id="boardOrientation">Белые внизу</span>
             </div>
-            <div class="board-controls" aria-label="Переход по ходам">
-              <button id="firstMove" type="button" aria-label="В начало">
+            <div
+              class="board-controls"
+              aria-label="Переход по ходам"
+              data-i18n-aria="moveNavAria"
+            >
+              <button
+                id="firstMove"
+                type="button"
+                aria-label="В начало"
+                data-i18n-aria="firstAria"
+              >
                 |‹
               </button>
-              <button id="prevMove" type="button" aria-label="Предыдущий ход">
+              <button
+                id="prevMove"
+                type="button"
+                aria-label="Предыдущий ход"
+                data-i18n-aria="prevAria"
+              >
                 ‹
               </button>
               <span id="moveCounter" aria-live="polite"></span>
-              <button id="nextMove" type="button" aria-label="Следующий ход">
+              <button
+                id="nextMove"
+                type="button"
+                aria-label="Следующий ход"
+                data-i18n-aria="nextAria"
+              >
                 ›
               </button>
-              <button id="lastMove" type="button" aria-label="В конец">
+              <button
+                id="lastMove"
+                type="button"
+                aria-label="В конец"
+                data-i18n-aria="lastAria"
+              >
                 ›|
               </button>
             </div>
-            <p class="board-hint">
+            <p class="board-hint" data-i18n="boardHint">
               Нажмите на ход ниже или используйте стрелки клавиатуры.
             </p>
           </section>
@@ -202,13 +274,18 @@
             <h2 id="modalTitle"></h2>
             <p id="modalEn" class="detail-en"></p>
             <p id="modalDesc" class="modal-desc"></p>
-            <h3>Ходы</h3>
-            <div id="moveList" class="move-list" aria-label="Ходы дебюта"></div>
-            <h3>Основные идеи</h3>
+            <h3 data-i18n="movesHeading">Ходы</h3>
+            <div
+              id="moveList"
+              class="move-list"
+              aria-label="Ходы дебюта"
+              data-i18n-aria="moveListAria"
+            ></div>
+            <h3 data-i18n="ideasHeading">Основные идеи</h3>
             <ul id="modalIdeas" class="ideas"></ul>
             <div id="openingNote" class="opening-note" hidden></div>
             <button id="modalFavorite" class="modal-fav" type="button">
-              В избранное
+              ♡ В избранное
             </button>
           </section>
         </div>

@@ -1,21 +1,244 @@
 "use strict";
 
 const STORAGE_KEY = "hod-konyom-favorites";
+const LANG_KEY = "hod-konyom-lang";
+const DEFAULT_LANG = "ru";
 const PAGE_SIZE = 12;
+
 const categories = [
-  { id: "all", label: "Все дебюты" },
-  { id: "gambits", label: "Гамбиты" },
-  { id: "open", label: "1.e4 e5" },
-  { id: "e4other", label: "Против 1.e4" },
-  { id: "qgambit", label: "Ферзевый гамбит" },
-  { id: "indian", label: "Индийские защиты" },
-  { id: "london", label: "Лондон и системы" },
-  { id: "flank", label: "Фланговые" },
-  { id: "unusual", label: "Редкие и гамбиты" },
+  { id: "all" },
+  { id: "gambits" },
+  { id: "open" },
+  { id: "e4other" },
+  { id: "qgambit" },
+  { id: "indian" },
+  { id: "london" },
+  { id: "flank" },
+  { id: "unusual" },
 ];
-const categoryNames = Object.fromEntries(
-  categories.map((category) => [category.id, category.label]),
-);
+
+const UI = {
+  ru: {
+    htmlLang: "ru",
+    docTitle: "Ход конём — атлас шахматных дебютов",
+    metaDescription:
+      "Шахматные дебюты и варианты с ходами, ECO-кодами, пояснениями и интерактивной доской.",
+    ogTitle: "Ход конём — атлас шахматных дебютов",
+    ogDescription:
+      "Изучайте шахматные дебюты по ходам, находите варианты и сохраняйте избранное.",
+    brand: "Ход конём",
+    brandSub: "Шахматный атлас",
+    brandAria: "Ход конём — на главную",
+    navCatalog: "Каталог",
+    navGambits: "Гамбиты",
+    navFavorites: "Избранное",
+    navAria: "Основная навигация",
+    langAria: "Язык интерфейса",
+    heroKicker: "Шахматная библиотека",
+    heroTitleA: "Атлас шахматных",
+    heroTitleB: "дебютов",
+    heroLead:
+      "Шахматные дебюты с ходами, ECO-кодами и пояснениями. Ищите варианты, изучайте позиции и сохраняйте избранное.",
+    heroOpen: "Открыть каталог",
+    heroGambits: "Гамбиты",
+    quickAria: "Популярные разделы",
+    quickLondon: "Лондонская система",
+    quickCaro: "Каро-Канн",
+    quickQueen: "Ферзевый гамбит",
+    quickSicilian: "Сицилианская",
+    quickAlien: "Alien и Martian",
+    gambitsTitle: "Гамбиты",
+    gambitsLead: "Жертва материала ради инициативы и атаки.",
+    showAllGambits: "Все гамбиты",
+    catalogTitle: "Каталог дебютов",
+    catalogLead: "Выберите позицию, чтобы разобрать её по ходам.",
+    searchLabel: "Поиск по каталогу",
+    searchPlaceholder: "Название, ход или код ECO",
+    sideLabel: "Сторона",
+    anySide: "Любая сторона",
+    whiteSide: "За белых",
+    blackSide: "За чёрных",
+    favFilter: "♡ Избранное",
+    chipsAria: "Разделы каталога",
+    resetButton: "Сбросить фильтры",
+    emptyTitle: "Ничего не найдено",
+    emptyText: "Попробуйте другое название или сбросьте фильтры.",
+    emptyButton: "Показать все дебюты",
+    loadMore: "Показать ещё",
+    footerBrand: "Ход конём",
+    footerSub: "Шахматные дебюты и варианты",
+    loadError: "Не удалось загрузить каталог",
+    loadErrorText:
+      "Проверьте, что файл openings.json находится рядом с index.html и сайт открыт через сервер.",
+    catAll: "Все дебюты",
+    catGambits: "Гамбиты",
+    catOpen: "1.e4 e5",
+    catE4Other: "Против 1.e4",
+    catQGambit: "Ферзевый гамбит",
+    catIndian: "Индийские защиты",
+    catLondon: "Лондон и системы",
+    catFlank: "Фланговые",
+    catUnusual: "Редкие и гамбиты",
+    catFallback: "Дебют",
+    diff1: "начальная",
+    diff2: "средняя",
+    diff3: "высокая",
+    diffUnknown: "не указана",
+    difficulty: "Сложность: {v}",
+    variants: ["вариант", "варианта", "вариантов"],
+    movesWord: ["ход", "хода", "ходов"],
+    found: "Найдено: {n} {w}",
+    favoritesAria: "Избранное: {n} {w}",
+    openAria: "Открыть дебют: {name}",
+    favAdd: "Добавить в избранное",
+    favRemove: "Убрать из избранного",
+    favButton: "♡ В избранное",
+    favSaved: "♥ В избранном",
+    movesHeading: "Ходы",
+    ideasHeading: "Основные идеи",
+    noteDefault: "Примечание",
+    noteLink: "Подробнее ↗",
+    boardSideAria: "Доска и управление ходами",
+    positionLabel: "Позиция на доске",
+    startPosition: "Начальная позиция",
+    gameStart: "Начало партии",
+    afterMove: "После {m}",
+    moveCounter: "{n}-й ход · {side}",
+    sideWhite: "белые",
+    sideBlack: "чёрные",
+    sideWhiteGen: "белых",
+    sideBlackGen: "чёрных",
+    lastMoveWhite: " · последний за белыми",
+    moveAria: "Ход {n} {side}: {san}",
+    boardAria: "Шахматная доска. {after}. {orientation}.",
+    flipBoard: "Повернуть доску",
+    whiteBottom: "Белые внизу",
+    blackBottom: "Чёрные внизу",
+    moveNavAria: "Переход по ходам",
+    firstAria: "В начало",
+    prevAria: "Предыдущий ход",
+    nextAria: "Следующий ход",
+    lastAria: "В конец",
+    boardHint:
+      "Нажмите на ход ниже или используйте стрелки клавиатуры.",
+    closeAria: "Закрыть окно",
+    moveListAria: "Ходы дебюта",
+  },
+  en: {
+    htmlLang: "en",
+    docTitle: "Knight's Move — an atlas of chess openings",
+    metaDescription:
+      "Chess openings and lines with moves, ECO codes, explanations and an interactive board.",
+    ogTitle: "Knight's Move — an atlas of chess openings",
+    ogDescription:
+      "Study chess openings move by move, find lines and keep your favourites.",
+    brand: "Knight's Move",
+    brandSub: "Chess atlas",
+    brandAria: "Knight's Move — back to top",
+    navCatalog: "Catalog",
+    navGambits: "Gambits",
+    navFavorites: "Favorites",
+    navAria: "Main navigation",
+    langAria: "Interface language",
+    heroKicker: "A chess library",
+    heroTitleA: "An atlas of chess",
+    heroTitleB: "openings",
+    heroLead:
+      "Chess openings with moves, ECO codes and plain-language explanations. Search lines, study positions and keep your favourites.",
+    heroOpen: "Browse the catalog",
+    heroGambits: "Gambits",
+    quickAria: "Popular sections",
+    quickLondon: "London System",
+    quickCaro: "Caro-Kann",
+    quickQueen: "Queen's Gambit",
+    quickSicilian: "Sicilian",
+    quickAlien: "Alien and Martian",
+    gambitsTitle: "Gambits",
+    gambitsLead: "Material given up for initiative and attack.",
+    showAllGambits: "All gambits",
+    catalogTitle: "Opening catalog",
+    catalogLead: "Pick a position to break it down move by move.",
+    searchLabel: "Search the catalog",
+    searchPlaceholder: "Name, move or ECO code",
+    sideLabel: "Side",
+    anySide: "Either side",
+    whiteSide: "For White",
+    blackSide: "For Black",
+    favFilter: "♡ Favorites",
+    chipsAria: "Catalog sections",
+    resetButton: "Reset filters",
+    emptyTitle: "Nothing found",
+    emptyText: "Try another name or reset the filters.",
+    emptyButton: "Show all openings",
+    loadMore: "Show more",
+    footerBrand: "Knight's Move",
+    footerSub: "Chess openings and lines",
+    loadError: "Could not load the catalog",
+    loadErrorText:
+      "Make sure openings.json sits next to index.html and that the site is served over HTTP.",
+    catAll: "All openings",
+    catGambits: "Gambits",
+    catOpen: "1.e4 e5",
+    catE4Other: "Against 1.e4",
+    catQGambit: "Queen's Gambit",
+    catIndian: "Indian Defenses",
+    catLondon: "London & Systems",
+    catFlank: "Flank Openings",
+    catUnusual: "Rare & Gambits",
+    catFallback: "Opening",
+    diff1: "beginner",
+    diff2: "intermediate",
+    diff3: "advanced",
+    diffUnknown: "not set",
+    difficulty: "Difficulty: {v}",
+    variants: ["variant", "variants", "variants"],
+    movesWord: ["move", "moves", "moves"],
+    found: "Found: {n} {w}",
+    favoritesAria: "Favorites: {n} {w}",
+    openAria: "Open opening: {name}",
+    favAdd: "Add to favorites",
+    favRemove: "Remove from favorites",
+    favButton: "♡ Add to favorites",
+    favSaved: "♥ In favorites",
+    movesHeading: "Moves",
+    ideasHeading: "Key ideas",
+    noteDefault: "Note",
+    noteLink: "Read more ↗",
+    boardSideAria: "Board and move controls",
+    positionLabel: "Position on the board",
+    startPosition: "Starting position",
+    gameStart: "Start of the game",
+    afterMove: "After {m}",
+    moveCounter: "Move {n} · {side}",
+    sideWhite: "White",
+    sideBlack: "Black",
+    sideWhiteGen: "White",
+    sideBlackGen: "Black",
+    lastMoveWhite: " · last move by White",
+    moveAria: "Move {n} {side}: {san}",
+    boardAria: "Chess board. {after}. {orientation}.",
+    flipBoard: "Flip board",
+    whiteBottom: "White at the bottom",
+    blackBottom: "Black at the bottom",
+    moveNavAria: "Move navigation",
+    firstAria: "To the start",
+    prevAria: "Previous move",
+    nextAria: "Next move",
+    lastAria: "To the end",
+    boardHint: "Click a move below or use the arrow keys.",
+    closeAria: "Close dialog",
+    moveListAria: "Opening moves",
+  },
+};
+
+const quickFilters = [
+  { key: "quickLondon", ru: "Лондон", en: "London" },
+  { key: "quickCaro", ru: "Каро-Канн", en: "Caro-Kann" },
+  { key: "quickQueen", ru: "Ферзевый гамбит", en: "Queen's Gambit" },
+  { key: "quickSicilian", ru: "Сицилианская", en: "Sicilian" },
+  { key: "quickAlien", ru: "Alien и Martian", en: "Alien and Martian" },
+];
+
 const pieces = {
   K: "♔",
   Q: "♕",
@@ -30,12 +253,16 @@ const pieces = {
   n: "♞",
   p: "♟",
 };
-const difficultyNames = { 1: "начальная", 2: "средняя", 3: "высокая" };
-const pluralRules = new Intl.PluralRules("ru");
+
+const pluralRules = {
+  ru: new Intl.PluralRules("ru"),
+  en: new Intl.PluralRules("en"),
+};
 const $ = (selector) => document.querySelector(selector);
 
 const state = {
   openings: [],
+  lang: DEFAULT_LANG,
   category: "all",
   visible: PAGE_SIZE,
   favoritesOnly: false,
@@ -46,9 +273,21 @@ const state = {
   returnFocus: null,
 };
 
+function ui(key) {
+  const copy = UI[state.lang] || UI.ru;
+  return key in copy ? copy[key] : UI.ru[key] || key;
+}
+
+function fmt(template, params = {}) {
+  return String(template).replace(
+    /\{(\w+)\}/g,
+    (match, name) => (name in params ? params[name] : match),
+  );
+}
+
 function plural(number, forms) {
-  const form = pluralRules.select(number);
-  return forms[form === "one" ? 0 : form === "few" ? 1 : 2];
+  const rule = pluralRules[state.lang].select(number);
+  return forms[rule === "one" ? 0 : rule === "few" ? 1 : 2];
 }
 
 function loadFavorites() {
@@ -68,6 +307,27 @@ function saveFavorites() {
   }
 }
 
+function loadLanguage() {
+  const fromUrl = new URLSearchParams(window.location.search).get("lang");
+  if (fromUrl && UI[fromUrl]) {
+    return fromUrl;
+  }
+  try {
+    const saved = localStorage.getItem(LANG_KEY);
+    return saved && UI[saved] ? saved : DEFAULT_LANG;
+  } catch {
+    return DEFAULT_LANG;
+  }
+}
+
+function saveLanguage() {
+  try {
+    localStorage.setItem(LANG_KEY, state.lang);
+  } catch {
+    // Falling back to the default language is fine without storage.
+  }
+}
+
 function escapeHtml(value) {
   return String(value ?? "").replace(
     /[&<>"']/g,
@@ -80,6 +340,77 @@ function escapeHtml(value) {
         "'": "&#39;",
       })[character],
   );
+}
+
+/* Поля с переводом: en-тексты приходят из openings.en.json. */
+function hasTranslation(opening) {
+  return state.lang === "en" && Boolean(opening.tr);
+}
+
+function titleOf(opening) {
+  return state.lang === "en" ? opening.en || opening.ru : opening.ru;
+}
+
+function secondaryTitleOf(opening) {
+  return state.lang === "en" ? opening.ru : opening.en;
+}
+
+function secondaryLang(opening) {
+  void opening;
+  return state.lang === "en" ? "ru" : "en";
+}
+
+function descOf(opening) {
+  return hasTranslation(opening) ? opening.tr.desc || opening.desc : opening.desc;
+}
+
+function ideasOf(opening) {
+  const ideas = hasTranslation(opening) ? opening.tr.ideas : null;
+  return Array.isArray(ideas) && ideas.length ? ideas : opening.ideas;
+}
+
+function spotlightTextOf(opening) {
+  return hasTranslation(opening)
+    ? opening.tr.spotlight || opening.spotlight.text
+    : opening.spotlight.text;
+}
+
+function noteOf(opening) {
+  if (!opening.note) {
+    return null;
+  }
+  if (hasTranslation(opening) && opening.tr.noteTitle) {
+    return {
+      ...opening.note,
+      title: opening.tr.noteTitle,
+      text: opening.tr.noteText || opening.note.text,
+    };
+  }
+  return opening.note;
+}
+
+const categoryKeys = {
+  all: "catAll",
+  gambits: "catGambits",
+  open: "catOpen",
+  e4other: "catE4Other",
+  qgambit: "catQGambit",
+  indian: "catIndian",
+  london: "catLondon",
+  flank: "catFlank",
+  unusual: "catUnusual",
+};
+
+function categoryName(cat) {
+  return ui(categoryKeys[cat] || "catFallback");
+}
+
+function difficultyName(diff) {
+  return diff ? ui(`diff${diff}`) : ui("diffUnknown");
+}
+
+function sideName(color) {
+  return color === "White" ? ui("whiteSide") : ui("blackSide");
 }
 
 function parsePosition(position) {
@@ -147,8 +478,8 @@ function formatMoves(moves, limit = moves.length) {
 
 function moveCountText(moves) {
   const count = Math.ceil(moves.length / 2);
-  const label = `${count} ${plural(count, ["ход", "хода", "ходов"])}`;
-  return moves.length % 2 ? `${label} · последний за белыми` : label;
+  const label = `${count} ${plural(count, ui("movesWord"))}`;
+  return moves.length % 2 ? `${label}${ui("lastMoveWhite")}` : label;
 }
 
 function isGambit(opening) {
@@ -158,7 +489,7 @@ function isGambit(opening) {
 }
 
 function filteredOpenings() {
-  const query = $("#search").value.trim().toLocaleLowerCase("ru");
+  const query = $("#search").value.trim().toLowerCase();
   const side = $("#colorFilter").value;
 
   return state.openings.filter((opening) => {
@@ -168,12 +499,14 @@ function filteredOpenings() {
       opening.en,
       opening.eco,
       opening.desc,
+      opening.tr ? opening.tr.desc : "",
+      opening.tr ? (opening.tr.ideas || []).join(" ") : "",
       ...(opening.tags || []),
       opening.moves.join(" "),
       allMoves,
     ]
       .join(" ")
-      .toLocaleLowerCase("ru");
+      .toLowerCase();
 
     const matchesCategory =
       state.category === "all" ||
@@ -181,10 +514,12 @@ function filteredOpenings() {
         ? isGambit(opening)
         : opening.cat === state.category);
 
+    const isAlienBundle = /^alien (?:и|and) martian$/i.test(query);
+
     return (
       matchesCategory &&
       (!query ||
-        (query === "alien и martian"
+        (isAlienBundle
           ? /alien|martian/i.test(searchable)
           : searchable.includes(query))) &&
       (!side || opening.color === side) &&
@@ -197,50 +532,59 @@ function renderCategories() {
   $("#chips").innerHTML = categories
     .map((category) => {
       const selected = category.id === state.category;
-      return `<button type="button" class="chip ${selected ? "active" : ""}" data-category="${category.id}" aria-pressed="${selected}">${escapeHtml(category.label)}</button>`;
+      return `<button type="button" class="chip ${selected ? "active" : ""}" data-category="${category.id}" aria-pressed="${selected}">${escapeHtml(
+        categoryName(category.id),
+      )}</button>`;
     })
     .join("");
 }
 
 function renderCounts() {
   const favoriteCount = state.favorites.size;
-  const favoriteWord = plural(favoriteCount, [
-    "вариант",
-    "варианта",
-    "вариантов",
-  ]);
+  const favoriteWord = plural(favoriteCount, ui("variants"));
   $("#favCount").textContent = favoriteCount;
   $("#favoritesNav").setAttribute(
     "aria-label",
-    `Избранное: ${favoriteCount} ${favoriteWord}`,
+    fmt(ui("favoritesAria"), { n: favoriteCount, w: favoriteWord }),
   );
   $("#onlyFavorites").setAttribute("aria-pressed", String(state.favoritesOnly));
 }
 
 function renderCard(opening) {
   const favorite = state.favorites.has(opening.id);
-  const level = difficultyNames[opening.diff] || "не указана";
-  const side = opening.color === "White" ? "За белых" : "За чёрных";
+  const level = difficultyName(opening.diff);
+  const side = sideName(opening.color);
+  const name = titleOf(opening);
+  const alt = secondaryTitleOf(opening);
   const finalPosition = opening.positions[opening.positions.length - 1];
-  const favoriteLabel = favorite
-    ? "Убрать из избранного"
-    : "Добавить в избранное";
+  const favoriteLabel = favorite ? ui("favRemove") : ui("favAdd");
+  const difficultyLabel = fmt(ui("difficulty"), { v: level });
 
   return `
     <article class="card">
-      <button type="button" class="card-open" data-id="${opening.id}" aria-label="Открыть дебют: ${escapeHtml(opening.ru)}">
+      <button type="button" class="card-open" data-id="${opening.id}" aria-label="${escapeHtml(
+        fmt(ui("openAria"), { name }),
+      )}">
         <span class="card-preview">
           <span class="mini-board" aria-hidden="true">${renderBoard(finalPosition, { previous: opening.positions[opening.positions.length - 2] })}</span>
         </span>
         <span class="card-body">
           <span class="card-meta"><span class="eco">${escapeHtml(opening.eco)}</span><span>${side}</span></span>
-          <span class="card-title">${escapeHtml(opening.ru)}</span>
-          <span class="card-en" lang="en">${escapeHtml(opening.en)}</span>
+          <span class="card-title">${escapeHtml(name)}</span>
+          <span class="card-en" lang="${secondaryLang(opening)}">${escapeHtml(alt)}</span>
           <span class="card-moves">${escapeHtml(formatMoves(opening.moves, 6))}</span>
-          <span class="card-bottom"><span>${escapeHtml(moveCountText(opening.moves))}</span><span title="Сложность: ${level}">Сложность: ${level}</span></span>
+          <span class="card-bottom"><span>${escapeHtml(
+            moveCountText(opening.moves),
+          )}</span><span title="${escapeHtml(
+            difficultyLabel,
+          )}">${escapeHtml(difficultyLabel)}</span></span>
         </span>
       </button>
-      <button type="button" class="favorite ${favorite ? "is-fav" : ""}" data-favorite="${opening.id}" aria-pressed="${favorite}" aria-label="${favoriteLabel}: ${escapeHtml(opening.ru)}" title="${favoriteLabel}">${favorite ? "♥" : "♡"}</button>
+      <button type="button" class="favorite ${favorite ? "is-fav" : ""}" data-favorite="${opening.id}" aria-pressed="${favorite}" aria-label="${escapeHtml(
+        favoriteLabel,
+      )}: ${escapeHtml(name)}" title="${escapeHtml(
+        favoriteLabel,
+      )}">${favorite ? "♥" : "♡"}</button>
     </article>`;
 }
 
@@ -248,12 +592,11 @@ function renderCatalog() {
   renderCategories();
   renderCounts();
   const results = filteredOpenings();
-  const resultWord = plural(results.length, [
-    "вариант",
-    "варианта",
-    "вариантов",
-  ]);
-  $("#resultCount").textContent = `Найдено: ${results.length} ${resultWord}`;
+  const resultWord = plural(results.length, ui("variants"));
+  $("#resultCount").textContent = fmt(ui("found"), {
+    n: results.length,
+    w: resultWord,
+  });
   $("#cards").innerHTML = results
     .slice(0, state.visible)
     .map(renderCard)
@@ -270,11 +613,18 @@ function renderSpotlights() {
     .map((opening) => {
       const finalPosition = opening.positions[opening.positions.length - 1];
       const previous = opening.positions[opening.positions.length - 2];
-      const side = opening.color === "White" ? "За белых" : "За чёрных";
-      return `<button type="button" class="spotlight-card" data-id="${opening.id}" aria-label="Открыть дебют: ${escapeHtml(opening.ru)}">
+      const side = sideName(opening.color);
+      const name = titleOf(opening);
+      return `<button type="button" class="spotlight-card" data-id="${opening.id}" aria-label="${escapeHtml(
+        fmt(ui("openAria"), { name }),
+      )}">
       <span class="spotlight-board" aria-hidden="true">${renderBoard(finalPosition, { previous })}</span>
-      <span class="spotlight-body"><span class="spotlight-meta"><span class="eco">${escapeHtml(opening.eco)}</span> ${side}</span>
-      <strong>${escapeHtml(opening.ru)}</strong><span>${escapeHtml(opening.spotlight.text)}</span></span></button>`;
+      <span class="spotlight-body"><span class="spotlight-meta"><span class="eco">${escapeHtml(
+        opening.eco,
+      )}</span> ${side}</span>
+      <strong>${escapeHtml(name)}</strong><span>${escapeHtml(
+        spotlightTextOf(opening),
+      )}</span></span></button>`;
     })
     .join("");
 }
@@ -304,7 +654,7 @@ function renderModalFavorite() {
   const button = $("#modalFavorite");
   button.classList.toggle("is-fav", favorite);
   button.setAttribute("aria-pressed", String(favorite));
-  button.textContent = favorite ? "♥ В избранном" : "♡ В избранное";
+  button.textContent = favorite ? ui("favSaved") : ui("favButton");
 }
 
 function renderNote(note) {
@@ -316,7 +666,7 @@ function renderNote(note) {
   }
 
   const title = document.createElement("strong");
-  title.textContent = note.title || "Примечание";
+  title.textContent = note.title || ui("noteDefault");
   const text = document.createElement("p");
   text.textContent = note.text || "";
   container.append(title, text);
@@ -328,12 +678,26 @@ function renderNote(note) {
       link.href = url.href;
       link.target = "_blank";
       link.rel = "noopener noreferrer";
-      link.textContent = "Подробнее ↗";
+      link.textContent = ui("noteLink");
       container.append(link);
     }
   } catch {
     // A note without a valid external link remains readable.
   }
+}
+
+function renderModalContent(opening) {
+  $("#modalEco").textContent = opening.eco;
+  $("#modalCat").textContent = categoryName(opening.cat);
+  $("#modalTitle").textContent = titleOf(opening);
+  $("#modalEn").setAttribute("lang", secondaryLang(opening));
+  $("#modalEn").textContent = secondaryTitleOf(opening);
+  $("#modalDesc").textContent = descOf(opening);
+  $("#modalIdeas").innerHTML = ideasOf(opening)
+    .map((idea) => `<li>${escapeHtml(idea)}</li>`)
+    .join("");
+  renderNote(noteOf(opening));
+  renderModalFavorite();
 }
 
 function openModal(id, trigger) {
@@ -344,16 +708,7 @@ function openModal(id, trigger) {
   state.active = opening;
   state.ply = opening.moves.length;
   state.returnFocus = trigger || document.activeElement;
-  $("#modalEco").textContent = opening.eco;
-  $("#modalCat").textContent = categoryNames[opening.cat] || "Дебют";
-  $("#modalTitle").textContent = opening.ru;
-  $("#modalEn").textContent = opening.en;
-  $("#modalDesc").textContent = opening.desc;
-  $("#modalIdeas").innerHTML = opening.ideas
-    .map((idea) => `<li>${escapeHtml(idea)}</li>`)
-    .join("");
-  renderNote(opening.note);
-  renderModalFavorite();
+  renderModalContent(opening);
   renderPosition();
   $("#modal").hidden = false;
   document.body.classList.add("modal-open");
@@ -388,22 +743,28 @@ function renderPosition() {
   });
   $("#flipBoard").setAttribute("aria-pressed", String(state.flipped));
   $("#boardOrientation").textContent = state.flipped
-    ? "Чёрные внизу"
-    : "Белые внизу";
+    ? ui("blackBottom")
+    : ui("whiteBottom");
 
   if (state.ply === 0) {
-    $("#moveLabel").textContent = "Начальная позиция";
-    $("#moveCounter").textContent = "Начало партии";
+    $("#moveLabel").textContent = ui("startPosition");
+    $("#moveCounter").textContent = ui("gameStart");
   } else {
     const number = Math.ceil(state.ply / 2);
-    const side = state.ply % 2 ? "белые" : "чёрные";
+    const side = state.ply % 2 ? ui("sideWhite") : ui("sideBlack");
     const notation = `${number}${state.ply % 2 ? "." : "..."}${opening.moves[state.ply - 1]}`;
-    $("#moveLabel").textContent = `После ${notation}`;
-    $("#moveCounter").textContent = `${number}-й ход · ${side}`;
+    $("#moveLabel").textContent = fmt(ui("afterMove"), { m: notation });
+    $("#moveCounter").textContent = fmt(ui("moveCounter"), {
+      n: number,
+      side,
+    });
   }
   board.setAttribute(
     "aria-label",
-    `Шахматная доска. ${$("#moveLabel").textContent}. ${$("#boardOrientation").textContent}.`,
+    fmt(ui("boardAria"), {
+      after: $("#moveLabel").textContent,
+      orientation: $("#boardOrientation").textContent,
+    }),
   );
 
   $("#firstMove").disabled = state.ply === 0;
@@ -414,9 +775,11 @@ function renderPosition() {
     .map((move, index) => {
       const current = state.ply === index + 1;
       const number = Math.floor(index / 2) + 1;
-      const side = index % 2 ? "чёрных" : "белых";
+      const side = index % 2 ? ui("sideBlackGen") : ui("sideWhiteGen");
       const notation = `${number}${index % 2 ? "..." : "."}${move}`;
-      return `<button type="button" data-ply="${index + 1}" class="${current ? "current" : ""}" aria-label="Ход ${number} ${side}: ${escapeHtml(move)}" aria-pressed="${current}">${escapeHtml(notation)}</button>`;
+      return `<button type="button" data-ply="${index + 1}" class="${current ? "current" : ""}" aria-label="${escapeHtml(
+        fmt(ui("moveAria"), { n: number, side, san: move }),
+      )}" aria-pressed="${current}">${escapeHtml(notation)}</button>`;
     })
     .join("");
 }
@@ -442,6 +805,59 @@ function showQuickSearch(query) {
   $("#search").value = query;
   renderCatalog();
   scrollToCatalog();
+}
+
+function applyLanguage(lang) {
+  state.lang = UI[lang] ? lang : DEFAULT_LANG;
+  saveLanguage();
+  const params = new URLSearchParams(window.location.search);
+  if (params.get("lang") !== state.lang) {
+    params.set("lang", state.lang);
+    const query = params.toString();
+    window.history.replaceState(
+      {},
+      "",
+      `${window.location.pathname}${query ? `?${query}` : ""}${window.location.hash}`,
+    );
+  }
+  const copy = UI[state.lang];
+
+  document.documentElement.lang = copy.htmlLang;
+  document.title = copy.docTitle;
+  const metaMap = [
+    ["meta[name='description']", "content", "metaDescription"],
+    ["meta[property='og:title']", "content", "ogTitle"],
+    ["meta[property='og:description']", "content", "ogDescription"],
+  ];
+  for (const [selector, attribute, key] of metaMap) {
+    const element = document.querySelector(selector);
+    if (element) {
+      element.setAttribute(attribute, copy[key]);
+    }
+  }
+
+  for (const element of document.querySelectorAll("[data-i18n]")) {
+    element.textContent = ui(element.dataset.i18n);
+  }
+  for (const element of document.querySelectorAll("[data-i18n-placeholder]")) {
+    element.setAttribute("placeholder", ui(element.dataset.i18nPlaceholder));
+  }
+  for (const element of document.querySelectorAll("[data-i18n-aria]")) {
+    element.setAttribute("aria-label", ui(element.dataset.i18nAria));
+  }
+  for (const element of document.querySelectorAll(".lang-switch button")) {
+    element.setAttribute(
+      "aria-pressed",
+      String(element.dataset.lang === state.lang),
+    );
+  }
+
+  renderCatalog();
+  renderSpotlights();
+  if (state.active) {
+    renderModalContent(state.active);
+    renderPosition();
+  }
 }
 
 function handleModalKeydown(event) {
@@ -530,8 +946,19 @@ $("#favoritesNav").addEventListener("click", () => {
   renderCatalog();
   scrollToCatalog();
 });
-document.querySelectorAll("[data-quick]").forEach((button) => {
-  button.addEventListener("click", () => showQuickSearch(button.dataset.quick));
+$(".lang-switch").addEventListener("click", (event) => {
+  const button = event.target.closest("[data-lang]");
+  if (button) {
+    applyLanguage(button.dataset.lang);
+  }
+});
+quickFilters.forEach((filter) => {
+  const button = document.querySelector(`[data-i18n="${filter.key}"]`);
+  if (button) {
+    button.addEventListener("click", () =>
+      showQuickSearch(filter[state.lang] || filter.ru),
+    );
+  }
 });
 $("#modal").addEventListener("click", (event) => {
   if (event.target.closest("[data-close]")) {
@@ -583,21 +1010,30 @@ document.addEventListener("keydown", (event) => {
   }
 });
 
-fetch("openings.json")
-  .then((response) => {
+applyLanguage(loadLanguage());
+
+Promise.all([
+  fetch("openings.json").then((response) => {
     if (!response.ok) {
       throw new Error(`HTTP ${response.status}`);
     }
     return response.json();
-  })
-  .then((openings) => {
+  }),
+  fetch("openings.en.json")
+    .then((response) => (response.ok ? response.json() : {}))
+    .catch(() => ({})),
+])
+  .then(([openings, translations]) => {
+    for (const opening of openings) {
+      opening.tr = translations[String(opening.id)] || null;
+    }
     state.openings = openings;
-    renderCatalog();
-    renderSpotlights();
+    applyLanguage(state.lang);
   })
   .catch(() => {
-    $("#resultCount").textContent = "Не удалось загрузить каталог";
-    $("#cards").innerHTML =
-      '<p class="load-error">Проверьте, что файл openings.json находится рядом с index.html и сайт открыт через сервер.</p>';
+    $("#resultCount").textContent = ui("loadError");
+    $("#cards").innerHTML = `<p class="load-error">${escapeHtml(
+      ui("loadErrorText"),
+    )}</p>`;
     $("#loadMore").hidden = true;
   });

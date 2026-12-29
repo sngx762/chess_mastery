@@ -32,7 +32,7 @@ with sync_playwright() as playwright:
         assert page.locator(".hero-stats, .first-move").count() == 0
         assert page.locator(".knight-area").is_visible()
         assert page.locator("#pawnCanvas, .visual-switch").count() == 0
-        page.locator('[data-quick="Alien и Martian"]').click()
+        page.locator('[data-i18n="quickAlien"]').click()
         assert page.evaluate("filteredOpenings().some(o => o.en.includes('Alien')) && filteredOpenings().some(o => o.en.includes('Martian'))")
         page.locator("#reset").click()
         page.locator("#showGambits").click()
@@ -86,6 +86,60 @@ with sync_playwright() as playwright:
         assert page.locator("#resultCount").inner_text() == "Найдено: 1 вариант"
         assert not errors, errors
         assert not page.evaluate("document.documentElement.scrollWidth > innerWidth")
+
+        # --- English version ---
+        assert page.locator(".lang-switch").is_visible()
+        favs = int(page.locator("#favCount").inner_text())
+        page.locator('[data-lang="en"]').click()
+        assert page.evaluate("document.documentElement.lang") == "en"
+        assert "atlas of chess openings" in page.title()
+        assert page.locator("#resultCount").inner_text() == "Found: 1 variant"
+        assert page.locator("#favoritesNav").get_attribute("aria-label") == (
+            f"Favorites: {favs} variant" + ("s" if favs != 1 else "")
+        )
+        page.locator("#reset").click()
+        assert page.locator("#resultCount").inner_text() == "Found: 258 variants"
+        assert page.locator("#catalogTitle").inner_text() == "Opening catalog"
+        assert page.locator("#loadMore").inner_text() == "Show more"
+        assert page.locator("#search").get_attribute("placeholder") == "Name, move or ECO code"
+        assert not page.evaluate(
+            "[...document.querySelectorAll('.card-title, .card-moves, .card-bottom')]"
+            ".some(el => /[\\u0400-\\u044f]/.test(el.textContent))"
+        )
+        assert page.evaluate(
+            "localStorage.getItem('hod-konyom-lang') === 'en'"
+        )
+        assert "lang=en" in page.url or page.url.endswith("/")
+        page.locator("#search").fill("alien")
+        matches = page.locator(".card-open").count()
+        assert matches >= 1
+        assert page.locator("#resultCount").inner_text() == f"Found: {matches} variants"
+        page.locator("#reset").click()
+        page.locator("#search").fill("C95")
+        assert page.locator(".card-open").count() == 1
+        assert page.locator("#resultCount").inner_text() == "Found: 1 variant"
+        assert page.locator(".card-title").first.inner_text() == "Ruy López: Breyer"
+        page.locator("#reset").click()
+        page.locator("#search").fill("alien")
+        page.locator(".card-open").first.click()
+        assert page.locator("#modalTitle").inner_text() == "Alien Gambit"
+        assert page.locator("#modalEn").inner_text() == "Гамбит Пришельца (Alien Gambit)"
+        assert not page.evaluate("/[\\u0400-\\u044f]/.test(document.querySelector('#modalDesc').textContent)")
+        assert page.locator("#moveCounter").inner_text() == "Move 6 · White"
+        assert page.locator("#openingNote").is_visible()
+        assert page.locator("#modalFavorite").inner_text() == "♥ In favorites"
+        assert page.locator("#board").get_attribute("aria-label").startswith("Chess board. After 6.Nxf7.")
+        page.keyboard.press("Escape")
+        page.reload(wait_until="networkidle")
+        assert page.locator("#resultCount").inner_text() == "Found: 258 variants"
+        assert page.locator("#favCount").inner_text() == str(favs)
+        page.locator('[data-lang="ru"]').click()
+        assert page.evaluate("document.documentElement.lang") == "ru"
+        assert page.locator("#resultCount").inner_text() == "Найдено: 258 вариантов"
+        page.locator("#reset").click()
+        assert not errors, errors
+        assert not page.evaluate("document.documentElement.scrollWidth > innerWidth")
+
         if width == 375:
             page.locator("#reset").click()
             page.evaluate("window.scrollTo(0, 0)")

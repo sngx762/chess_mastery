@@ -6,7 +6,7 @@
 
 **Онлайн:** https://sngx.dpdns.org (ранее — `chess-mastery.netlify.app`)
 
-> **TL;DR (EN):** a static, framework-free chess opening atlas — 258 lines with SAN moves, ECO codes, plain-language explanations and FEN positions. Catalog with search, filters, favourites and a board viewer. No engine, no build step, no external assets.
+> **TL;DR (EN):** a static, framework-free chess opening atlas — 258 lines with SAN moves, ECO codes, plain-language explanations and FEN positions. Catalog with search, filters, favourites and a board viewer. The whole interface is bilingual (RU/EN, switch in the header or `?lang=en`). No engine, no build step, no external assets.
 
 ![Ход конём — каталог](docs/preview-desktop.jpg)
 
@@ -20,6 +20,8 @@
 | `style.css` | оформление, адаптив от 320 px, доска 8×8 из равных клеток |
 | `app.js` | каталог, поиск, фильтры, пагинация, избранное, показ ходов, поворот доски |
 | `openings.json` | вся база дебютов — 258 записей (см. раздел «Данные») |
+| `openings.en.json` | английские переводы текстов (`desc`, `ideas`, `spotlight`, `note`) тех же 258 записей |
+| `tools/build_i18n.py` | сборка `openings.en.json` из переводов (справочный инструмент, на сайт не влияет) |
 | `hero-knight.jpg` | картинка коня на первом экране (локальный файл, не CDN) |
 | `favicon.svg` | иконка |
 | `validate_catalog.py` | проверка данных: легальность SAN, совпадение позиций, повторы |
@@ -55,6 +57,9 @@ python3 -m http.server 4173
 | `ideas` | массив строк | ключевые идеи варианта |
 | `tags` | массив строк | теги для поиска и фильтров |
 | `positions` | массив строк | FEN после каждого полухода, первым — начальный; строго соответствует `moves` |
+| `spotlight` | объект (6 записей) | `order` + `text` — карточка в подборке гамбитов |
+| `note` | объект (8 записей) | `title` + `text` + `link` — заметка в модалке |
+| `who` | строка | кому вариант любил играть; в интерфейсе не выводится |
 
 Необязательные поля:
 
@@ -101,10 +106,27 @@ python3 -m http.server 4173
 3. `positions` — пересчитайте из `moves` (получается на один FEN больше, чем полуходов: сначала стартовая позиция). Вручную не пишите: сверка с `moves` обязательна.
 4. Прогоните `python3 validate_catalog.py` — он проверяет легальность каждого полухода, совпадение позиций и дубли полных последовательностей.
 
+## Язык / Language (RU / EN)
+
+Сайт двуязычный, но это **не две версии сайта**, а один `index.html`:
+
+- переключатель `RU | EN` в шапке; выбор сохраняется в `localStorage` (ключ `hod-konyom-lang`) и попадает в адресную строку как `?lang=en`, так что ссылку можно расшарить;
+- интерфейс: словарь `UI = { ru: {...}, en: {...} }` в `app.js` (99 строк на язык) + атрибуты `data-i18n` / `data-i18n-aria` / `data-i18n-placeholder` в `index.html`; узлы вроде `<html lang>`, `<title>`, `description`, `og:*` тоже перезаписываются;
+- названия дебютов уже были в `openings.json` в поле `en`;
+- тексты (`desc`, `ideas`, `spotlight`, заметки) вынесены в `openings.en.json` — словарь `{"<id>": {"desc", "ideas", "spotlight", "noteTitle", "noteText"}}` на те же 258 id.
+
+В английском режиме название на карточке — английское, а русское остаётся подписью (в русской версии наоборот — зеркально). Поиск и в русском, и в английском режиме сразу ищет по обоим языкам.
+
+Если `openings.en.json` не загрузился (нет файла, `file://`), сайт не падает: интерфейс остаётся английским, а описания показываются по-русски.
+
+Переводы добавляются в `tools/i18n_batch_*.py`, сборка — `python3 tools/build_i18n.py`.
+
+![Английская версия](docs/preview-desktop-en.jpg)
+
 ## Проверки
 
 ```bash
-# данные
+# данные (включая сверку переводов)
 pip install python-chess
 python3 validate_catalog.py
 
@@ -113,7 +135,9 @@ pip install playwright && playwright install chromium
 python3 test_site.py
 ```
 
-`test_site.py` проходит на вьюпортах 320×640, 375×812, 768×1024, 1024×768, 1440×900 и проверяет, что горизонтального скролла нет, избранное читается из `localStorage`, а доска рисуется из 64 равных клеток.
+`validate_catalog.py` проверяет и переводы: набор id в `openings.en.json` совпадает с каталогом, `desc` и каждая `idea` непустые и без кириллицы, число `ideas` равно числу идей в оригинале, переведены все `spotlight` и заметки, заполнено поле `en`.
+
+`test_site.py` проходит на вьюпортах 320×640, 375×812, 768×1024, 1024×768, 1440×900 и проверяет, что горизонтального скролла нет, избранное читается из `localStorage`, а доска рисуется из 64 равных клеток. Отдельно на каждом вьюпорте переключается EN: проверяются `html lang`, заголовок, «Found: 258 variants», английские карточки без кириллицы в заголовках, английские счётчики ходов и заметка в модалке, возврат в RU.
 
 ## Фичи интерфейса
 
@@ -122,6 +146,7 @@ python3 test_site.py
 - **Избранное** — хранится в браузере, ключ localStorage: `hod-konyom-favorites`.
 - **Просмотр ходов**: пошаговая листалка, FEN-позиции, переворот доски, авто-прокрутка.
 - **Пагинация** каталога (по 12 карточек) и клавиатурная навигация по кнопкам.
+- **Два языка** — RU/EN в шапке, состояние в `localStorage` и в `?lang=`; склонения («1 вариант / 2 варианта / 258 вариантов» и «1 variant / 258 variants») считаются через `Intl.PluralRules`.
 
 ## Откуда взяты данные
 

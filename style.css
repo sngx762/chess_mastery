@@ -1236,3 +1236,59 @@ select:focus-visible {
     display: none;
   }
 }
+
+/* Переключатель языка интерфейса (RU / EN). */
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 2px;
+  border: 1px solid #d3dcd0;
+  border-radius: 4px;
+  background: #edf1e9;
+}
+.lang-switch button {
+  border: 0;
+  padding: 4px 9px;
+  border-radius: 3px;
+  background: transparent;
+  color: #5c6f60;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+}
+.lang-switch button:hover {
+  color: var(--green);
+}
+.lang-switch button[aria-pressed="true"] {
+  background: var(--green);
+  color: #fffdf0;
+}
+.lang-switch button:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
+}
+
+/* Заголовок героя разбит на две части, первая — обычным цветом. */
+.hero h1 span.plain {
+  color: inherit;
+}
+
+/* Английская версия: плотный трекинг заголовков читает хуже. */
+html[lang="en"] .hero h1 {
+  letter-spacing: -0.02em;
+  font-size: clamp(38px, 4.2vw, 54px);
+}
+html[lang="en"] .hero-title,
+html[lang="en"] .catalog-heading h2,
+html[lang="en"] .gambit-heading h2 {
+  letter-spacing: -0.015em;
+}
+@media (max-width: 370px) {
+  .lang-switch button {
+    padding: 4px 7px;
+    font-size: 11px;
+  }
+}

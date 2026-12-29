@@ -1,0 +1,2584 @@
+{
+ "1": {
+  "desc": "The most popular first move: White fights for the centre straight away. Every opening after 1.e4 e5 is called an open game.",
+  "ideas": [
+   "A quick grip on the centre and fast development",
+   "Open lines for an attack"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "10": {
+  "desc": "The second most popular open game. The bishop eyes f7 at once — Black's weakest point.",
+  "ideas": [
+   "Pressure on f7",
+   "Quick development"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "100": {
+  "desc": "Black gives up a pawn and the centre for activity and open lines. A sharp, rare reply.",
+  "ideas": [
+   "A sacrifice for activity",
+   "Open lines"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "101": {
+  "desc": "Black refuses the Slav structure, developing the knight to c6 and preparing ...e5. An unusual, lively defence.",
+  "ideas": [
+   "Counterplay with ...e5",
+   "Active knights"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "102": {
+  "desc": "Black strikes ...c5 at once, accepting an isolated d-pawn but free piece play. A dynamic opening.",
+  "ideas": [
+   "The isolated d-pawn",
+   "Free play"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "103": {
+  "desc": "In the Cambridge Springs Defence the black queen goes to a5, pressures c3 and prepares tactical strikes.",
+  "ideas": [
+   "Pressure on d4",
+   "Ready-made tactical shots"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "104": {
+  "desc": "Black develops the bishop to b4, blending Nimzo and Queen's Gambit ideas. A flexible, modern defence.",
+  "ideas": [
+   "Pinning the c3 knight",
+   "A flexible structure"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "105": {
+  "desc": "Black fianchettoes the bishop and waits for White's big centre, then counterattacks it. A favourite of fighters.",
+  "ideas": [
+   "Fianchetto and counter-strike",
+   "An attack on the broad centre"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "106": {
+  "desc": "White plays f3, preparing g4 and a direct attack on the king. Black answers with ...e5 and ...c5.",
+  "ideas": [
+   "The g4 attack",
+   "The ...e5 break for Black"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "107": {
+  "desc": "White builds a centre of four pawns. A brutal clash of centre versus fianchetto.",
+  "ideas": [
+   "A huge centre",
+   "Attack and counterattack in the centre"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "108": {
+  "desc": "White immediately strikes on g5, stopping ...e5. A precise, quiet system against the King's Indian.",
+  "ideas": [
+   "Blocking ...e5",
+   "Control of the dark squares"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "109": {
+  "desc": "The main line of the King's Indian: both sides castle short and Black strikes the centre with ...e5.",
+  "ideas": [
+   "The classical setup",
+   "Attacking opposite castling"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "11": {
+  "desc": "The Quiet Game. Both bishops come out to the centre and the fight usually turns positional.",
+  "ideas": [
+   "Symmetrical development",
+   "Preparing d3-d4"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "110": {
+  "desc": "Black strikes on b4, hindering e4 and preparing a blow in the centre. One of the most solid defences against 1.d4.",
+  "ideas": [
+   "Pinning the c3 knight",
+   "Control of the e4 square"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "111": {
+  "desc": "White forces the exchange on c3 with a3 and gets the bishop pair at the cost of doubled pawns.",
+  "ideas": [
+   "Doubled pawns on the c-file",
+   "Two bishops and space"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "112": {
+  "desc": "White defends the e4 square with the queen, keeping the tension. A hugely popular modern system.",
+  "ideas": [
+   "Defending e4 with the queen",
+   "A flexible structure"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "113": {
+  "desc": "Black fianchettoes the bishop to b7, developing from below. A soft, flexible defence without early commitments.",
+  "ideas": [
+   "The b7 fianchetto",
+   "Flexible development"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "114": {
+  "desc": "Black lets White build a centre in order to shell it afterwards. A dynamic hypermodern defence.",
+  "ideas": [
+   "Attacking the big centre",
+   "Fast piece development"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "115": {
+  "desc": "White creates doubled c-pawns and an e4 centre while Black chases the bishop along the diagonal. A sharp theoretical battle.",
+  "ideas": [
+   "The e4 centre",
+   "Doubled c-pawns"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "116": {
+  "desc": "In the Russian Variation White attacks the d5 pawn with the queen and prepares to seize the centre.",
+  "ideas": [
+   "Pressure on f6",
+   "A slow grip on the centre"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "117": {
+  "desc": "Black checks at once with the bishop on b4, forcing White to decide. A quiet cousin of the Nimzo-Indian.",
+  "ideas": [
+   "The b4 bishop check",
+   "A simple setup"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "118": {
+  "desc": "A mix of the Queen's Gambit and the Réti: White fianchettoes the bishop to g2 for a solid, pleasant position.",
+  "ideas": [
+   "The g2 fianchetto",
+   "Control of the centre and the long diagonal"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "119": {
+  "desc": "Black accepts an asymmetrical structure with an isolated d-pawn, relying on counterplay and piece activity.",
+  "ideas": [
+   "The isolated d-pawn",
+   "Counterplay on the wings"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "12": {
+  "desc": "Black attacks the e4 knight with the f6 knight. It leads to sharp lines such as the Venetian and the Fried Liver.",
+  "ideas": [
+   "Counterattack on e4",
+   "Sharp tactical lines"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "120": {
+  "desc": "Black sacrifices a pawn to open the a- and b-files for queenside counterplay. The classic positional gambit.",
+  "ideas": [
+   "A sacrifice for open lines",
+   "An attack on the queenside"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": "Black gives up a pawn for pressure along the a- and b-files."
+ },
+ "121": {
+  "desc": "Black sacrifices the b5 pawn for an open line and central counterplay. A cousin of the Benko Gambit.",
+  "ideas": [
+   "A sacrifice for the b-file",
+   "Counterplay in the centre"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "122": {
+  "desc": "Black builds a blocked structure with ...e5. A less sharp alternative to the Modern Benoni.",
+  "ideas": [
+   "A blocked centre",
+   "A simple structure"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "123": {
+  "desc": "White builds the same sturdy setup (Bf4, e3, Nbd2, c3, Bd3) against nearly any black reply. Ideal for beginners and blitz.",
+  "ideas": [
+   "A universal setup",
+   "A solid centre and development"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "124": {
+  "desc": "The main London treatment: White plays c3 and e3, preparing Ne5 and a slow advance in the centre.",
+  "ideas": [
+   "Preparing Ne5",
+   "Slow pressure in the centre"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "125": {
+  "desc": "The bishop goes to g5 immediately, regardless of Black's setup. A simple, pleasant system.",
+  "ideas": [
+   "The bishop to g5",
+   "A flexible setup"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "126": {
+  "desc": "White strikes on f6 with the bishop at once, dodging the Indian defences. A sharp, low-theory system.",
+  "ideas": [
+   "The strike on f6",
+   "Avoiding the Indian defences"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "127": {
+  "desc": "White develops the knight to c3 and strikes with the bishop on g5, preparing e4. An aggressive alternative to 1.d4 systems.",
+  "ideas": [
+   "Pressure on f6",
+   "Preparing e4"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "128": {
+  "desc": "White builds a sturdy home setup (e3, Bd3, O-O) and waits for a comfortable moment for e4. Simple and reliable.",
+  "ideas": [
+   "A standard setup",
+   "The e4 break at the right moment"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "129": {
+  "desc": "White sacrifices a pawn for furious development and attack. A cult gambit for tactics lovers.",
+  "ideas": [
+   "A sacrifice for development",
+   "A kingside attack"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "13": {
+  "desc": "White gives up a pawn for furious development and an open b-file. A romantic, attacking opening.",
+  "ideas": [
+   "A pawn sacrifice for development",
+   "An attack on the king"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": "A pawn for quick development and a fight for the centre."
+ },
+ "130": {
+  "desc": "A hybrid of the London and the Veresov Attack: White places the knight on c3 and the bishop on f4 at once, preparing e4 and sharp play.",
+  "ideas": [
+   "An early strike at the centre",
+   "A mixed system"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "131": {
+  "desc": "White starts on the flank, controlling d5 without an early d4. A flexible, strategic choice of champions.",
+  "ideas": [
+   "Control of d5",
+   "A flexible structure"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "132": {
+  "desc": "Both sides fianchetto their bishops and fight for the centre. A calm, manoeuvring battle.",
+  "ideas": [
+   "Fianchettos on both sides",
+   "Manoeuvring play"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "133": {
+  "desc": "White plays a Sicilian with colours reversed and an extra tempo. Rich, flexible strategy.",
+  "ideas": [
+   "A Sicilian a tempo up",
+   "Fianchettos on both sides"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "134": {
+  "desc": "The Botvinnik System: White builds a structure with the c4 and e4 pawns and develops the bishop to g2.",
+  "ideas": [
+   "The g2 fianchetto",
+   "A flexible setup"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "135": {
+  "desc": "White avoids d4, fianchettoes the bishop and pressures the centre from the flank. Hypermodern classicism.",
+  "ideas": [
+   "Flank pressure on the centre",
+   "A flexible structure"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "136": {
+  "desc": "White plays the same formation (Nf3, g3, Bg2, O-O, d3, e4) against any reply. An elegant, flexible system.",
+  "ideas": [
+   "A universal setup",
+   "A central strike after castling"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "137": {
+  "desc": "A mirror image of the Dutch Defence: White plays f4 at once, preparing e4 and a kingside attack.",
+  "ideas": [
+   "An early f4",
+   "Preparing e4"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "138": {
+  "desc": "Black answers with ...f5 right away, targeting White's kingside. An asymmetric, combative defence.",
+  "ideas": [
+   "Control of e4",
+   "A kingside attack"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "139": {
+  "desc": "Black fianchettoes the bishop and prepares ...e5/...d6, building strong counterplay on the long diagonal.",
+  "ideas": [
+   "The g7 fianchetto",
+   "The ...e5 break"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "14": {
+  "desc": "A quiet defence: the bishop retreats to e7, avoiding sharpness. Reliable but passive.",
+  "ideas": [
+   "Sidestepping the sharp lines",
+   "A solid castling"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "140": {
+  "desc": "Black builds the d5/e6/f5/c6 pawn chain, restricting the centre. The c8 bishop can end up locked in.",
+  "ideas": [
+   "A sturdy pawn chain",
+   "Counterplay on the queenside"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "141": {
+  "desc": "Black develops without an early ...g6, sometimes checking with the bishop on b4. A flexible Dutch treatment.",
+  "ideas": [
+   "Development without a fianchetto",
+   "Control of e4"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "142": {
+  "desc": "White fianchettoes the bishop to b2 at once. An unusual, flexible start, a favourite of Bent Larsen.",
+  "ideas": [
+   "The b2 fianchetto",
+   "Flexible play"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "143": {
+  "desc": "White prepares the g2 fianchetto without revealing plans. A calm, flexible opening.",
+  "ideas": [
+   "The g2 fianchetto",
+   "A flexible structure"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "144": {
+  "desc": "A provocative first move with the g-pawn. Dubious but a striking blitz surprise.",
+  "ideas": [
+   "Provocation",
+   "An unusual idea"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "145": {
+  "desc": "The rare first move f3. It weakens the king's position but can throw the opponent off balance.",
+  "ideas": [
+   "Unusual development",
+   "A psychological surprise"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "146": {
+  "desc": "Black sacrifices a pawn with 1...e5 against 1.d4, counting on White playing carelessly. Dubious but a sharp surprise.",
+  "ideas": [
+   "A sacrifice for the initiative",
+   "Traps for White"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "147": {
+  "desc": "Black sacrifices a pawn for quick development after 1.d4 Nf6 2.c4 e5. A sharp and sound counter-gambit.",
+  "ideas": [
+   "A sacrifice for development",
+   "Counterplay in the centre"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": "The counter-strike 2...e5 against the queen's pawn."
+ },
+ "148": {
+  "desc": "White offers a pawn for quick development and an open game. The Urushev Gambit arises from the Bishop's Opening.",
+  "ideas": [
+   "A pawn sacrifice for development",
+   "Pressure on the centre and f7"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "149": {
+  "desc": "White hits back in the centre with 2.e4 against the Dutch, sacrificing a pawn for space and attack.",
+  "ideas": [
+   "A sacrifice for the centre",
+   "An attack against Black's flank"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "15": {
+  "desc": "White sacrifices a pawn and castles, building a fearsome initiative. It demands precise play.",
+  "ideas": [
+   "A pawn sacrifice for the initiative",
+   "Fast castling and attack"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "150": {
+  "desc": "White fianchettoes the bishop to b2 at once (the Sokolsky/Polish opening). A rare but respectable flank start.",
+  "ideas": [
+   "The b2 fianchetto",
+   "Fast bishop development"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "151": {
+  "desc": "White develops the knight to c3, preparing e4 and unusual development. A curious surprise.",
+  "ideas": [
+   "Development without a pawn centre",
+   "Preparing e4"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "152": {
+  "desc": "The first move e3 opens the path for the f1 bishop and keeps options flexible.",
+  "ideas": [
+   "Opening the f1-a6 diagonal",
+   "Flexibility"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "153": {
+  "desc": "A waiting move: White prepares b4 and a fianchetto without revealing the plan. Pure exoticism.",
+  "ideas": [
+   "Preparing b4",
+   "A hidden plan"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "154": {
+  "desc": "The rare first move a4 grabs queenside space but does little for development.",
+  "ideas": [
+   "The a1 fianchetto",
+   "A psychological effect"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "155": {
+  "desc": "A waiting move h3 to stop ...Bg4 and prepare g4. Exotic prophylaxis.",
+  "ideas": [
+   "Preventing ...Bg4",
+   "Preparing g4"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "156": {
+  "desc": "A knight to the rim — the Sodium Attack. Harmless exoticism to drag the opponent out of theory.",
+  "ideas": [
+   "Unusual development",
+   "A psychological surprise"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "157": {
+  "desc": "Black attacks the centre with ...c5; after d5 an old Benoni structure arises.",
+  "ideas": [
+   "A Benoni structure",
+   "Counterplay on the wings"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "158": {
+  "desc": "Black attacks the centre with 7...c5. White can push d5, keeping practical chances to attack. With accurate defence Black keeps the advantage.",
+  "ideas": [
+   "Keeping the initiative with d5",
+   "Do not treat the trap as forced"
+  ],
+  "noteText": "After 8.d5 White has traps, but with accurate defence Black keeps the advantage.",
+  "noteTitle": "Answering ...c5",
+  "spotlight": ""
+ },
+ "159": {
+  "desc": "After 7...c5 8.d5 the blunder 8...Qxd5?? allows 9.Bc4! and after 9...Qxc4 10.Ne5+ White gives check with an attack on the queen. It is a trap, not a refutation of ...c5.",
+  "ideas": [
+   "The decoy on c4",
+   "Check with an attack on the queen"
+  ],
+  "noteText": "The move 10.Ne5+ attacks king and queen at once. The trap only works if Black errs with 8...Qxd5 and 9...Qxc4.",
+  "noteTitle": "A trap",
+  "spotlight": ""
+ },
+ "16": {
+  "desc": "The classical attack: White sacrifices the knight on f7. 6.Nxf7 is not a check itself; after 6...Kxf7 comes 7.Qf3+.",
+  "ideas": [
+   "A knight sacrifice for an attack on the king",
+   "Checks and winning material"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "160": {
+  "desc": "After the inaccuracy 7...Bg4? the move 8.Ne5+ attacks the king and the g4 bishop simultaneously.",
+  "ideas": [
+   "A knight fork",
+   "Winning a piece back"
+  ],
+  "noteText": "After 7...Bg4? the knight attacks the bishop with check. White can win the piece back.",
+  "noteTitle": "A trap",
+  "spotlight": ""
+ },
+ "161": {
+  "desc": "Black develops the bishop and, after the check, steps aside with the king. White's attack continues, but with careful defence the extra piece gives Black an advantage.",
+  "ideas": [
+   "Do not confuse ...Bf5 with the mistaken ...Bg4",
+   "Playing for the initiative"
+  ],
+  "noteText": "After 7...Bf5 and 8.Ne5+ Black can step away with the king to g8. With accurate play Black keeps the advantage.",
+  "noteTitle": "Black's defence",
+  "spotlight": ""
+ },
+ "162": {
+  "desc": "Black plays ...c5 instead of ...h6, so the typical sacrifice on f7 no longer works the same way.",
+  "ideas": [
+   "A strike in the centre",
+   "Choosing a different move order"
+  ],
+  "noteText": "The move 5...c5 instead of 5...h6 stops White's usual sacrifice on f7.",
+  "noteTitle": "How to avoid the gambit",
+  "spotlight": ""
+ },
+ "163": {
+  "desc": "Witty_Alien's Martian Gambit — the answer to 4...Bf5, when Black avoids the usual Alien Gambit. White sacrifices the knight on e6 to disrupt Black's development. The gambit is risky: with accurate defence Black is better.",
+  "ideas": [
+   "The knight sacrifice on e6",
+   "After ...fxe6 the knight heads to e5",
+   "Hindering Black's development"
+  ],
+  "noteText": "White sacrifices the knight after 4...Bf5. The gambit is dangerous in practice, but with accurate defence Black is better.",
+  "noteTitle": "The Martian Gambit",
+  "spotlight": "The knight sacrifice on e6 against 4...Bf5 in the Caro-Kann."
+ },
+ "164": {
+  "desc": "After the sacrifice 7.Ne6 Black accepts the piece and then retreats the bishop to f5. White keeps attacking chances, but Black is better with accurate play.",
+  "ideas": [
+   "Control of the light squares",
+   "Piece development and king safety"
+  ],
+  "noteText": "After 8...Bf5 Black keeps the extra piece. White has to look for the initiative.",
+  "noteTitle": "Black's defence",
+  "spotlight": ""
+ },
+ "165": {
+  "desc": "Black offers a pawn with ...d5 for piece activity and an attack on the king.",
+  "ideas": [
+   "A pawn sacrifice for the initiative",
+   "Pressure on the kingside"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "166": {
+  "desc": "An open game: both sides fight for the centre after 1.e4 e5. In the position shown, the last move by Black is Nxe4.",
+  "ideas": [
+   "Pressure on the centre and the e5 pawn",
+   "Piece development and play on the wings"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "167": {
+  "desc": "An open game: both sides fight for the centre after 1.e4 e5. In the position shown, the last move by Black is Bb7.",
+  "ideas": [
+   "Pressure on the centre and the e5 pawn",
+   "Piece development and play on the wings"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "168": {
+  "desc": "An open game: both sides fight for the centre after 1.e4 e5. In the position shown, the last move by Black is h6.",
+  "ideas": [
+   "Pressure on the centre and the e5 pawn",
+   "Piece development and play on the wings"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "169": {
+  "desc": "An open game: both sides fight for the centre after 1.e4 e5. In the position shown, the last move by Black is Na5.",
+  "ideas": [
+   "Pressure on the centre and the e5 pawn",
+   "Piece development and play on the wings"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "17": {
+  "desc": "Instead of defending, Black strikes on f2 with the bishop, creating wild tactical complications. A test of nerves.",
+  "ideas": [
+   "Counterattack instead of defence",
+   "Tactical chaos"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "170": {
+  "desc": "An open game: both sides fight for the centre after 1.e4 e5. In the position shown, the last move by Black is Qd7.",
+  "ideas": [
+   "Pressure on the centre and the e5 pawn",
+   "Piece development and play on the wings"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "171": {
+  "desc": "The Berlin endgame: after the queens are traded Black loses the right to castle, but keeps the bishop pair.",
+  "ideas": [
+   "Trading the queens",
+   "Play against Black's pawn structure"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "172": {
+  "desc": "An open game: both sides fight for the centre after 1.e4 e5. In the position shown, the last move by White is Nxd4.",
+  "ideas": [
+   "Pressure on the centre and the e5 pawn",
+   "Piece development and play on the wings"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "173": {
+  "desc": "An open game: both sides fight for the centre after 1.e4 e5. In gambit lines material can be offered for the initiative; the exact compensation depends on the continuation. In the position shown, the last move by Black is d5.",
+  "ideas": [
+   "Pressure on the centre and the e5 pawn",
+   "Piece development and play on the wings"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "174": {
+  "desc": "An open game: both sides fight for the centre after 1.e4 e5. In the position shown, the last move by Black is Nd4.",
+  "ideas": [
+   "Pressure on the centre and the e5 pawn",
+   "Piece development and play on the wings"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "175": {
+  "desc": "An open game: both sides fight for the centre after 1.e4 e5. In the position shown, the last move by Black is d6.",
+  "ideas": [
+   "Pressure on the centre and the e5 pawn",
+   "Piece development and play on the wings"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "176": {
+  "desc": "An open game: both sides fight for the centre after 1.e4 e5. In gambit lines material can be offered for the initiative; the exact compensation depends on the continuation. In the position shown, the last move by White is c3.",
+  "ideas": [
+   "Piece development",
+   "A fight for the centre"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "177": {
+  "desc": "An open game: both sides fight for the centre after 1.e4 e5. In the position shown, the last move by Black is Bb4+.",
+  "ideas": [
+   "Piece development",
+   "A fight for the centre"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "178": {
+  "desc": "In the Ulvestad Variation Black offers the ...b5 pawn to deflect the c4 bishop from defending d5.",
+  "ideas": [
+   "The ...b5 counterattack",
+   "A tactical fight for d5"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "179": {
+  "desc": "An open game: both sides fight for the centre after 1.e4 e5. In the position shown, the last move by Black is Bc5.",
+  "ideas": [
+   "Piece development",
+   "A fight for the centre"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "18": {
+  "desc": "White hits the centre immediately, opening the game. Simpler than the Ruy Lopez, yet still solid.",
+  "ideas": [
+   "An immediate blow in the centre",
+   "Quick opening of lines"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "180": {
+  "desc": "An open game: both sides fight for the centre after 1.e4 e5. In the position shown, the last move by White is e5.",
+  "ideas": [
+   "Piece development",
+   "A fight for the centre"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "181": {
+  "desc": "An open game: both sides fight for the centre after 1.e4 e5. In the position shown, the last move by Black is Qh4.",
+  "ideas": [
+   "Piece development",
+   "A fight for the centre"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "182": {
+  "desc": "An open game: both sides fight for the centre after 1.e4 e5. In gambit lines material can be offered for the initiative; the exact compensation depends on the continuation. In the position shown, the last move by White is Bc4.",
+  "ideas": [
+   "Piece development",
+   "A fight for the centre"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "183": {
+  "desc": "An open game: both sides fight for the centre after 1.e4 e5. In gambit lines material can be offered for the initiative; the exact compensation depends on the continuation. In the position shown, the last move by Black is Bh4+.",
+  "ideas": [
+   "Piece development",
+   "A fight for the centre"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "184": {
+  "desc": "An open game: both sides fight for the centre after 1.e4 e5. In gambit lines material can be offered for the initiative; the exact compensation depends on the continuation. In the position shown, the last move by Black is d6.",
+  "ideas": [
+   "Piece development",
+   "A fight for the centre"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "185": {
+  "desc": "White sacrifices the knight on f7 to drag the black king out of its shelter. A risky gambit.",
+  "ideas": [
+   "A knight sacrifice",
+   "Quick development and attack"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "186": {
+  "desc": "The Vienna version of the Algaier Gambit: White allows a threat to the knight in order to attack f7.",
+  "ideas": [
+   "Attack on f7",
+   "A sacrifice and fast development"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "187": {
+  "desc": "An open game: both sides fight for the centre after 1.e4 e5. In gambit lines material can be offered for the initiative; the exact compensation depends on the continuation. In the position shown, the last move by White is d4.",
+  "ideas": [
+   "Piece development",
+   "A fight for the centre"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "188": {
+  "desc": "An open game: both sides fight for the centre after 1.e4 e5. In the position shown, the last move by Black is Nf6.",
+  "ideas": [
+   "Piece development",
+   "A fight for the centre"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "189": {
+  "desc": "An open game: both sides fight for the centre after 1.e4 e5. In the position shown, the last move by Black is Bc5.",
+  "ideas": [
+   "Piece development",
+   "A fight for the centre"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "19": {
+  "desc": "White sacrifices a pawn for rapid development and attack. Popular in blitz.",
+  "ideas": [
+   "A sacrifice for development",
+   "An open game"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "190": {
+  "desc": "An open game: both sides fight for the centre after 1.e4 e5. In the position shown, the last move by Black is exd4.",
+  "ideas": [
+   "Piece development",
+   "A fight for the centre"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "191": {
+  "desc": "An open game: both sides fight for the centre after 1.e4 e5. In the position shown, the last move by White is Ne2.",
+  "ideas": [
+   "Piece development",
+   "A fight for the centre"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "192": {
+  "desc": "An open game: both sides fight for the centre after 1.e4 e5. In the position shown, the last move by White is d4.",
+  "ideas": [
+   "Piece development",
+   "A fight for the centre"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "193": {
+  "desc": "An open game: both sides fight for the centre after 1.e4 e5. In gambit lines material can be offered for the initiative; the exact compensation depends on the continuation. In the position shown, the last move by Black is Nc6.",
+  "ideas": [
+   "Piece development",
+   "A fight for the centre"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "194": {
+  "desc": "A semi-open defence: Black answers 1.e4 without the symmetrical ...e5. In the position shown, the last move by White is Be3.",
+  "ideas": [
+   "The fight for d4 and the half-open c-file",
+   "Asymmetric play and counterattack"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "195": {
+  "desc": "A semi-open defence: Black answers 1.e4 without the symmetrical ...e5. In the position shown, the last move by White is Bc4.",
+  "ideas": [
+   "The fight for d4 and the half-open c-file",
+   "Asymmetric play and counterattack"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "196": {
+  "desc": "A semi-open defence: Black answers 1.e4 without the symmetrical ...e5. In the position shown, the last move by White is Qe2.",
+  "ideas": [
+   "The fight for d4 and the half-open c-file",
+   "Asymmetric play and counterattack"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "197": {
+  "desc": "A semi-open defence: Black answers 1.e4 without the symmetrical ...e5. In the position shown, the last move by Black is e6.",
+  "ideas": [
+   "The fight for d4 and the half-open c-file",
+   "Asymmetric play and counterattack"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "198": {
+  "desc": "A semi-open defence: Black answers 1.e4 without the symmetrical ...e5. In the position shown, the last move by Black is Nc6.",
+  "ideas": [
+   "The fight for d4 and the half-open c-file",
+   "Asymmetric play and counterattack"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "199": {
+  "desc": "A semi-open defence: Black answers 1.e4 without the symmetrical ...e5. In the position shown, the last move by White is Bd3.",
+  "ideas": [
+   "The fight for d4 and the half-open c-file",
+   "Asymmetric play and counterattack"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "2": {
+  "desc": "The oldest and most fundamental opening. White pins the c6 knight, pressing on the centre and preparing a long fight for the bishop pair.",
+  "ideas": [
+   "Pressure on the c6 knight and the e5 point",
+   "A fight for the centre and the initiative"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "20": {
+  "desc": "After recapturing with the knight, White keeps an active knight in the centre. A very balanced line.",
+  "ideas": [
+   "An active knight in the centre",
+   "A balanced position"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "200": {
+  "desc": "A semi-open defence: Black answers 1.e4 without the symmetrical ...e5. In the position shown, the last move by White is Be3.",
+  "ideas": [
+   "The fight for d4 and the half-open c-file",
+   "Asymmetric play and counterattack"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "201": {
+  "desc": "A semi-open defence: Black answers 1.e4 without the symmetrical ...e5. In the position shown, the last move by Black is d6.",
+  "ideas": [
+   "The fight for d4 and the half-open c-file",
+   "Asymmetric play and counterattack"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "202": {
+  "desc": "A semi-open defence: Black answers 1.e4 without the symmetrical ...e5. In the position shown, the last move by Black is d6.",
+  "ideas": [
+   "The fight for d4 and the half-open c-file",
+   "Asymmetric play and counterattack"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "203": {
+  "desc": "A semi-open defence: Black answers 1.e4 without the symmetrical ...e5. In the position shown, the last move by White is Bb5+.",
+  "ideas": [
+   "The fight for d4 and the half-open c-file",
+   "Asymmetric play and counterattack"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "204": {
+  "desc": "A semi-open defence: Black answers 1.e4 without the symmetrical ...e5. In the position shown, the last move by White is c3.",
+  "ideas": [
+   "The fight for d4 and the half-open c-file",
+   "Asymmetric play and counterattack"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "205": {
+  "desc": "White offers the b4 pawn to deflect the c5 pawn and to occupy the centre.",
+  "ideas": [
+   "The b4 pawn sacrifice",
+   "Preparing d4"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "206": {
+  "desc": "A semi-open defence: Black answers 1.e4 without the symmetrical ...e5. In the position shown, the last move by White is Nxe4.",
+  "ideas": [
+   "The central pawn structure",
+   "A counter-strike against the pawn chain"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "207": {
+  "desc": "A semi-open defence: Black answers 1.e4 without the symmetrical ...e5. In the position shown, the last move by Black is c5.",
+  "ideas": [
+   "The central pawn structure",
+   "A counter-strike against the pawn chain"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "208": {
+  "desc": "A semi-open defence: Black answers 1.e4 without the symmetrical ...e5. In the position shown, the last move by Black is Be7.",
+  "ideas": [
+   "The central pawn structure",
+   "A counter-strike against the pawn chain"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "209": {
+  "desc": "White plays h4, giving up a pawn to open the h-file and attack the king.",
+  "ideas": [
+   "A pawn sacrifice",
+   "Pressure along the h-file"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "21": {
+  "desc": "The romantic opening of the nineteenth century: White gives up the f-pawn to crack the centre and attack the king.",
+  "ideas": [
+   "A pawn sacrifice for the centre",
+   "A kingside attack"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": "White sacrifices the f-pawn for an attack and control of the centre."
+ },
+ "210": {
+  "desc": "A semi-open defence: Black answers 1.e4 without the symmetrical ...e5. In the position shown, the last move by White is Qxh7.",
+  "ideas": [
+   "The central pawn structure",
+   "A counter-strike against the pawn chain"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "211": {
+  "desc": "A semi-open defence: Black answers 1.e4 without the symmetrical ...e5. In the position shown, the last move by Black is Nd7.",
+  "ideas": [
+   "Fighting for the centre after ...d5",
+   "Developing the c8 bishop and the pieces"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "212": {
+  "desc": "A semi-open defence: Black answers 1.e4 without the symmetrical ...e5. In the position shown, the last move by Black is Nd7.",
+  "ideas": [
+   "Fighting for the centre after ...d5",
+   "Developing the c8 bishop and the pieces"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "213": {
+  "desc": "A semi-open defence: Black answers 1.e4 without the symmetrical ...e5. In the position shown, the last move by Black is Nxf6.",
+  "ideas": [
+   "Fighting for the centre after ...d5",
+   "Developing the c8 bishop and the pieces"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "214": {
+  "desc": "White supports the e4 pawn with f3, keeping a strong centre and allowing sharp lines.",
+  "ideas": [
+   "Supporting the e4 pawn",
+   "Preparing development and attack"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "215": {
+  "desc": "A semi-open defence: Black answers 1.e4 without the symmetrical ...e5. In the position shown, the last move by Black is Bg4.",
+  "ideas": [
+   "A fight for the centre",
+   "Piece development and king safety"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "216": {
+  "desc": "A semi-open defence: Black answers 1.e4 without the symmetrical ...e5. In the position shown, the last move by White is exd6.",
+  "ideas": [
+   "A fight for the centre",
+   "Piece development and king safety"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "217": {
+  "desc": "A semi-open defence: Black answers 1.e4 without the symmetrical ...e5. In the position shown, the last move by Black is O-O.",
+  "ideas": [
+   "A fight for the centre",
+   "Piece development and king safety"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "218": {
+  "desc": "A semi-open defence: Black answers 1.e4 without the symmetrical ...e5. In the position shown, the last move by White is Qd2.",
+  "ideas": [
+   "A fight for the centre",
+   "Piece development and king safety"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "219": {
+  "desc": "A semi-open defence: Black answers 1.e4 without the symmetrical ...e5. In the position shown, the last move by White is f4.",
+  "ideas": [
+   "A fight for the centre",
+   "Piece development and king safety"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "22": {
+  "desc": "Black takes the pawn. White gets the open f-file and space for an attack.",
+  "ideas": [
+   "An extra pawn for Black",
+   "The open f-file for White"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "220": {
+  "desc": "A semi-open defence: Black answers 1.e4 without the symmetrical ...e5. In the position shown, the last move by White is Nc3.",
+  "ideas": [
+   "A fight for the centre",
+   "Piece development and king safety"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "221": {
+  "desc": "A Queen's Gambit or Slav line: the sides contest the centre on the queenside. In gambit lines material can be offered for the initiative; the exact compensation depends on the continuation. In the position shown, the last move by Black is exd5.",
+  "ideas": [
+   "Control of the centre",
+   "Harmonious piece development"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "222": {
+  "desc": "A Queen's Gambit or Slav line: the sides contest the centre on the queenside. In gambit lines material can be offered for the initiative; the exact compensation depends on the continuation. In the position shown, the last move by Black is Qxf6.",
+  "ideas": [
+   "Control of the centre",
+   "Harmonious piece development"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "223": {
+  "desc": "A Queen's Gambit or Slav line: the sides contest the centre on the queenside. In gambit lines material can be offered for the initiative; the exact compensation depends on the continuation. In the position shown, the last move by Black is c5.",
+  "ideas": [
+   "Control of the centre",
+   "Harmonious piece development"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "224": {
+  "desc": "A Queen's Gambit or Slav line: the sides contest the centre on the queenside. In gambit lines material can be offered for the initiative; the exact compensation depends on the continuation. In the position shown, the last move by Black is a6.",
+  "ideas": [
+   "Control of the centre",
+   "Harmonious piece development"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "225": {
+  "desc": "A Queen's Gambit or Slav line: the sides contest the centre on the queenside. In the position shown, the last move by Black is b5.",
+  "ideas": [
+   "Supporting the d5 pawn with ...c6",
+   "Developing the queenside bishop"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "226": {
+  "desc": "A Queen's Gambit or Slav line: the sides contest the centre on the queenside. In the position shown, the last move by Black is Bf5.",
+  "ideas": [
+   "Supporting the d5 pawn with ...c6",
+   "Developing the queenside bishop"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "227": {
+  "desc": "A Queen's Gambit or Slav line: the sides contest the centre on the queenside. In the position shown, the last move by Black is Bf5.",
+  "ideas": [
+   "Supporting the d5 pawn with ...c6",
+   "Developing the queenside bishop"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "228": {
+  "desc": "A Queen's Gambit or Slav line: the sides contest the centre on the queenside. In the position shown, the last move by Black is Bb4.",
+  "ideas": [
+   "Supporting the d5 pawn with ...c6",
+   "Developing the queenside bishop"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "229": {
+  "desc": "A Queen's Gambit or Slav line: the sides contest the centre on the queenside. In the position shown, the last move by Black is Bf5.",
+  "ideas": [
+   "Supporting the d5 pawn with ...c6",
+   "Developing the queenside bishop"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "23": {
+  "desc": "Black declines the pawn and develops the bishop to c5. A calm and reliable defence.",
+  "ideas": [
+   "Keeping the pawn",
+   "Developing the bishop to c5"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "230": {
+  "desc": "White plays e4 against Black's triangle structure, opening a sharp fight in the centre.",
+  "ideas": [
+   "A fight for the central squares",
+   "Active development in gambit lines"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "231": {
+  "desc": "A Queen's Gambit or Slav line: the sides contest the centre on the queenside. In the position shown, the last move by Black is dxc4.",
+  "ideas": [
+   "Supporting the d5 pawn with ...c6",
+   "Developing the queenside bishop"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "232": {
+  "desc": "An Indian or related system: control of the centre and timely counter-strokes matter. In the position shown, the last move by White is Nf3.",
+  "ideas": [
+   "White's bishop on the long diagonal",
+   "Pressure on the queenside"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "233": {
+  "desc": "An Indian or related system: control of the centre and timely counter-strokes matter. In the position shown, the last move by Black is O-O.",
+  "ideas": [
+   "White's bishop on the long diagonal",
+   "Pressure on the queenside"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "234": {
+  "desc": "A Queen's Gambit or Slav line: the sides contest the centre on the queenside. In gambit lines material can be offered for the initiative; the exact compensation depends on the continuation. In the position shown, the last move by Black is c5.",
+  "ideas": [
+   "Control of the centre",
+   "Harmonious piece development"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "235": {
+  "desc": "An Indian or related system: control of the centre and timely counter-strokes matter. In the position shown, the last move by White is Bg2.",
+  "ideas": [
+   "White's pawn centre versus the fianchetto",
+   "Black's central counter-strike"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "236": {
+  "desc": "An Indian or related system: control of the centre and timely counter-strokes matter. In the position shown, the last move by White is d5.",
+  "ideas": [
+   "White's pawn centre versus the fianchetto",
+   "Black's central counter-strike"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "237": {
+  "desc": "An Indian or related system: control of the centre and timely counter-strokes matter. In the position shown, the last move by White is Be3.",
+  "ideas": [
+   "White's pawn centre versus the fianchetto",
+   "Black's central counter-strike"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "238": {
+  "desc": "An Indian or related system: control of the centre and timely counter-strokes matter. In the position shown, the last move by White is h3.",
+  "ideas": [
+   "White's pawn centre versus the fianchetto",
+   "Black's central counter-strike"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "239": {
+  "desc": "An Indian or related system: control of the centre and timely counter-strokes matter. In the position shown, the last move by Black is c5.",
+  "ideas": [
+   "White's pawn centre versus the fianchetto",
+   "Black's central counter-strike"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "24": {
+  "desc": "The sharpest line of the King's Gambit: Black pushes the kingside pawns, White attacks them.",
+  "ideas": [
+   "Attacking Black's pawn roller",
+   "A sharp tactical fight"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "240": {
+  "desc": "An Indian or related system: control of the centre and timely counter-strokes matter. In the position shown, the last move by Black is a6.",
+  "ideas": [
+   "White's pawn centre versus the fianchetto",
+   "Black's central counter-strike"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "241": {
+  "desc": "An Indian or related system: control of the centre and timely counter-strokes matter. In the position shown, the last move by White is Qd2.",
+  "ideas": [
+   "White's pawn centre versus the fianchetto",
+   "Black's central counter-strike"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "242": {
+  "desc": "An Indian or related system: control of the centre and timely counter-strokes matter. In the position shown, the last move by Black is c5.",
+  "ideas": [
+   "Pinning the c3 knight",
+   "Control of e4"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "243": {
+  "desc": "An Indian or related system: control of the centre and timely counter-strokes matter. In the position shown, the last move by White is d5.",
+  "ideas": [
+   "Pinning the c3 knight",
+   "Control of e4"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "244": {
+  "desc": "An Indian or related system: control of the centre and timely counter-strokes matter. In the position shown, the last move by White is f3.",
+  "ideas": [
+   "Pinning the c3 knight",
+   "Control of e4"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "245": {
+  "desc": "An Indian or related system: control of the centre and timely counter-strokes matter. In the position shown, the last move by Black is Ne4.",
+  "ideas": [
+   "Pinning the c3 knight",
+   "Control of e4"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "246": {
+  "desc": "An Indian or related system: control of the centre and timely counter-strokes matter. In the position shown, the last move by Black is Nc6.",
+  "ideas": [
+   "Pinning the c3 knight",
+   "Control of e4"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "247": {
+  "desc": "An Indian or related system: control of the centre and timely counter-strokes matter. In the position shown, the last move by Black is d5.",
+  "ideas": [
+   "Black's queenside bishop fianchetto",
+   "Control of e4"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "248": {
+  "desc": "An Indian or related system: control of the centre and timely counter-strokes matter. In the position shown, the last move by Black is Ba6.",
+  "ideas": [
+   "Black's queenside bishop fianchetto",
+   "Control of e4"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "249": {
+  "desc": "An Indian or related system: control of the centre and timely counter-strokes matter. In the position shown, the last move by Black is O-O.",
+  "ideas": [
+   "Black's queenside bishop fianchetto",
+   "Control of e4"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "25": {
+  "desc": "White sacrifices the knight for a lightning attack after castling. For true romantics.",
+  "ideas": [
+   "A knight sacrifice for the attack",
+   "Fast castling and a storm"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "250": {
+  "desc": "An Indian or related system: control of the centre and timely counter-strokes matter. In the position shown, the last move by White is Bf4.",
+  "ideas": [
+   "White builds a strong centre",
+   "Black attacks the centre with pieces and pawns"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "251": {
+  "desc": "An Indian or related system: control of the centre and timely counter-strokes matter. In the position shown, the last move by White is e3.",
+  "ideas": [
+   "White builds a strong centre",
+   "Black attacks the centre with pieces and pawns"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "252": {
+  "desc": "An Indian or related system: control of the centre and timely counter-strokes matter. In the position shown, the last move by Black is g6.",
+  "ideas": [
+   "An asymmetric pawn structure",
+   "Black's queenside counterplay"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "253": {
+  "desc": "Black develops the bishop to d6 and can continue with the ...Bc7-a5 manoeuvre, pressuring White's position.",
+  "ideas": [
+   "The bishop manoeuvre d6-c7-a5",
+   "Pressure on White's centre"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "254": {
+  "desc": "A flank opening: development and pressure on the centre combine with a flexible move order. In the position shown, the last move by White is g3.",
+  "ideas": [
+   "Flank control of d5",
+   "Flexible development and move order"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "255": {
+  "desc": "A flank opening: development and pressure on the centre combine with a flexible move order. In the position shown, the last move by White is g3.",
+  "ideas": [
+   "Flank control of d5",
+   "Flexible development and move order"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "256": {
+  "desc": "A flank opening: development and pressure on the centre combine with a flexible move order. In the position shown, the last move by Black is e6.",
+  "ideas": [
+   "Flank control of d5",
+   "Flexible development and move order"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "257": {
+  "desc": "A flank opening: development and pressure on the centre combine with a flexible move order. In gambit lines material can be offered for the initiative; the exact compensation depends on the continuation. In the position shown, the last move by White is e3.",
+  "ideas": [
+   "Control of the central squares",
+   "Flexible development"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "258": {
+  "desc": "A flank opening: development and pressure on the centre combine with a flexible move order. In the position shown, the last move by White is Nc3.",
+  "ideas": [
+   "Control of the central squares",
+   "Flexible development"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "26": {
+  "desc": "White develops the knight flexibly, keeping the option of transposing into the Italian or the Vienna Gambit.",
+  "ideas": [
+   "Flexible development",
+   "Preparing f4 or Bc4"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "27": {
+  "desc": "White sacrifices the f-pawn for the centre and an attack. A sharp cousin of the King's Gambit.",
+  "ideas": [
+   "A sacrifice for the centre",
+   "An attack on the kingside"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "28": {
+  "desc": "Both sides develop their knights symmetrically. A calm, textbook start.",
+  "ideas": [
+   "Symmetrical development",
+   "Harmonious piece placement"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "29": {
+  "desc": "In the Rubinstein Variation Black answers 4.Bb5 with the active 4...Nd4, attacking bishop and knight.",
+  "ideas": [
+   "A knight counter-strike in the centre",
+   "Pressure on the b5 bishop and f3 knight"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "3": {
+  "desc": "The main defence: Black immediately asks the bishop — retreat or trade. The most frequent line in modern tournaments.",
+  "ideas": [
+   "Relieving the tension on c6",
+   "Preparing ...b5 and ...Bb7"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "30": {
+  "desc": "Black immediately attacks the e4 pawn with the same knight. Symmetrical and extremely reliable.",
+  "ideas": [
+   "Instant counterattack",
+   "Simplification and equality"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "31": {
+  "desc": "Black supports the e5 pawn with ...d6. Solid but cramped; White gains space.",
+  "ideas": [
+   "Supporting e5 with the d6 pawn",
+   "More space for White"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "32": {
+  "desc": "Black sacrifices a pawn for quick development and an attack. A sharp surprise against the unprepared.",
+  "ideas": [
+   "The ...f5 counterattack",
+   "A pawn sacrifice for the initiative"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "33": {
+  "desc": "White brings the bishop to c4 at once, aiming at f7. A historic, flexible start.",
+  "ideas": [
+   "Pressure on f7",
+   "Flexible development"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "34": {
+  "desc": "A weak defence: ...f6 undermines the king. White grabs the advantage quickly.",
+  "ideas": [
+   "Weakening the king's position",
+   "A quick advantage for White"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "35": {
+  "desc": "White sacrifices two pawns for wild development. Fun in blitz, risky in a serious game.",
+  "ideas": [
+   "Two pawns for development",
+   "A quick attack"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "36": {
+  "desc": "A cousin of the Danish: White gives up a pawn for space and the initiative.",
+  "ideas": [
+   "A sacrifice for space",
+   "An open game"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "37": {
+  "desc": "White sacrifices the knight for a pawn centre and the initiative. A risky gambit for sharp play.",
+  "ideas": [
+   "A knight sacrifice for the centre",
+   "An attack on the black knight"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "38": {
+  "desc": "Black sacrifices a pawn for quick development and tactical threats. The gambit was popularised by Eric Rosen, but with accurate play White keeps an edge.",
+  "ideas": [
+   "A sacrifice for open lines",
+   "An attack on the white king"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "39": {
+  "desc": "Black strikes ...d5 at once, but after exd5 a pawn is lost. Dubious, yet rarely seen.",
+  "ideas": [
+   "Opening up the centre",
+   "The risk of losing a pawn"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "4": {
+  "desc": "The Berlin Wall. After 4...Nf6 5.O-O Nxe4 Black heads for a solid endgame. Kasparov's favourite weapon against computers.",
+  "ideas": [
+   "Trading on e4 and simplifying",
+   "Safe but passive endgame"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "40": {
+  "desc": "White prepares d4, supporting the centre with the c3 pawn. An old but respectable start.",
+  "ideas": [
+   "Preparing d4",
+   "Supporting the centre"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "41": {
+  "desc": "Black counterattacks immediately with ...f5 against the Ruy Lopez. A sharp, nervous reply.",
+  "ideas": [
+   "The ...f5 counterattack",
+   "Cracking the centre"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "42": {
+  "desc": "The most popular and combative defence against 1.e4. Black fianchettoes the bishop and plays for counterattack down the half-open c-file.",
+  "ideas": [
+   "Counterplay along the c-file",
+   "An asymmetric fight"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "43": {
+  "desc": "The King of the Sicilians. The ...a6 move is flexible and dangerous. Most legendary games have been played here.",
+  "ideas": [
+   "The flexible ...a6 setup",
+   "Razor-sharp theory"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "44": {
+  "desc": "Black fianchettoes the bishop to g7 and usually castles short. The Yugoslav Attack often brings opposite castling and mutual attacks.",
+  "ideas": [
+   "The g7 fianchetto",
+   "Attacking opposite castling"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "45": {
+  "desc": "Black plays ...e5, letting the white knight into d5, but gets a strong centre. A heavily theoretical line.",
+  "ideas": [
+   "A solid e5 centre",
+   "A white knight on d5"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "46": {
+  "desc": "Black develops without an early ...a6, keeping flexibility. A solid base for many systems.",
+  "ideas": [
+   "Flexible development",
+   "Preparing ...e6/...g6"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "47": {
+  "desc": "A sturdy pawn chain with ...e6/...d6 and the swift ...d5 strike. One of the world champions' main systems.",
+  "ideas": [
+   "A sound structure",
+   "The ...d5 counter-strike"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "48": {
+  "desc": "White avoids d4 and builds a closed setup with g3 and Bg2. A slow strategic battle.",
+  "ideas": [
+   "Sidestepping d4",
+   "Fianchetto and manoeuvres"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "49": {
+  "desc": "Instead of d4 White develops the bishop to b5 and pressures the c6 knight. A popular anti-Sicilian system.",
+  "ideas": [
+   "Pressure on the c6 knight",
+   "Avoiding the main lines"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "5": {
+  "desc": "Classical closed Ruy Lopez: a slow manouevring battle with the d4 break at the right moment.",
+  "ideas": [
+   "Preparing d4",
+   "Manoeuvring play on the wings"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "50": {
+  "desc": "White prepares d4 without tension. A simple, reliable way to dodge heavy theory.",
+  "ideas": [
+   "Preparing d4",
+   "Quiet play"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "51": {
+  "desc": "White goes f4 right away with the idea of f5 and a kingside attack. An aggressive anti-Sicilian.",
+  "ideas": [
+   "The quick f5 break",
+   "An attack on the king"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "52": {
+  "desc": "White sacrifices a pawn for furious development. A sharp gambit for tactical blitz play.",
+  "ideas": [
+   "A sacrifice for development",
+   "An open d-file"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "53": {
+  "desc": "The main open system: White pressures f6 and pins the knight. Huge, deep theory.",
+  "ideas": [
+   "Pinning the f6 knight",
+   "A kingside attack"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "54": {
+  "desc": "Black builds a flexible structure and can head into different setups. A favourite defence of many champions.",
+  "ideas": [
+   "A flexible setup",
+   "Preparing ...d5"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "55": {
+  "desc": "An early ...a6 (the Kan system) gives Black a flexible, reliable position without early commitments.",
+  "ideas": [
+   "A flexible setup",
+   "Control of the b5 square"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "56": {
+  "desc": "Black attacks the e4 pawn with the knight, avoiding an early ...d6/...e6. A flexible, less common system.",
+  "ideas": [
+   "A knight counterattack",
+   "A flexible structure"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "57": {
+  "desc": "An early ...a6 meets the Rossolimo and prepares ...d6. A calm, low-theory defence.",
+  "ideas": [
+   "Preventing Bb5",
+   "Flexible development"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "58": {
+  "desc": "Black builds the ...d5/...e6 chain, getting a solid but somewhat cramped position. A favourite of positional players.",
+  "ideas": [
+   "A sturdy pawn chain",
+   "Counterplay on the queenside"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "59": {
+  "desc": "Black strikes with the bishop on b4, creating tension. Sharp lines with sacrifices on e6 and attacking play.",
+  "ideas": [
+   "Pinning the c3 knight",
+   "A kingside attack"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "6": {
+  "desc": "White trades bishop for knight, doubling Black's c-pawns. A simple, solid line.",
+  "ideas": [
+   "Doubled pawns for Black",
+   "The bishop pair advantage"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "60": {
+  "desc": "Black develops the knight to f6, maintaining the tension in the centre. A balanced main line.",
+  "ideas": [
+   "Control of the centre",
+   "A slow struggle"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "61": {
+  "desc": "White sidesteps the ...Bb4 pin with Nd2, keeping flexibility. A calm, pleasant system.",
+  "ideas": [
+   "Avoiding the pin",
+   "A flexible structure"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "62": {
+  "desc": "White fixes the chain with e5 and gains space. Black later hits it with ...c5/...f6.",
+  "ideas": [
+   "Space with e5",
+   "Attack on the white chain"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "63": {
+  "desc": "In the McCutcheon Variation Black answers the knight pin with a counter-pin of his own bishop.",
+  "ideas": [
+   "The active b4 bishop",
+   "Sharp tactical lines"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "64": {
+  "desc": "An early exchange in the centre leads to a simplified, symmetrical structure. Often a quick draw.",
+  "ideas": [
+   "A symmetrical structure",
+   "Minimal theory"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "65": {
+  "desc": "Black prepares ...d5 without weakening the queenside. One of the most reliable defences against 1.e4.",
+  "ideas": [
+   "A solid centre with ...d5",
+   "A safe king"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "66": {
+  "desc": "The classical setup: Black trades in the centre and develops. A solid, clean position.",
+  "ideas": [
+   "Trading in the centre",
+   "Quick development"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "67": {
+  "desc": "White fixes the chain with e5. Black later strikes ...c5 for queenside counterplay.",
+  "ideas": [
+   "Space with e5",
+   "Counterplay with ...c5"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "68": {
+  "desc": "White trades the central pawns. A symmetrical structure usually arises; an isolated pawn can appear in the Panov Attack after c4.",
+  "ideas": [
+   "The isolated d-pawn",
+   "Active pieces"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "69": {
+  "desc": "White plays c4 against the isolated d5 pawn. A sharp, tactics-rich positional fight.",
+  "ideas": [
+   "Attacking the isolated pawn",
+   "Open lines"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "7": {
+  "desc": "Black immediately retreats the knight, threatening to win the bishop back on c6. A sharp, rare reply.",
+  "ideas": [
+   "Counterplay against the b5 bishop",
+   "Knight activity"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "70": {
+  "desc": "Black trades knights but takes doubled f-pawns and an open g-file. Counterplay against the weaknesses.",
+  "ideas": [
+   "Trading the knights",
+   "Doubled f-pawns for Black"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "71": {
+  "desc": "A wild gambit against the Caro-Kann: White sacrifices the knight on f7, luring the black king into the centre. Invented by the streamer Witty_Alien (CM Volen Dyulgerov) and spread worldwide by GothamChess and Eric Rosen. Objectively unsound, but deadly in blitz.",
+  "ideas": [
+   "The knight sacrifice on f7",
+   "Luring the king to the centre",
+   "Attack on the light squares"
+  ],
+  "noteText": "White gives up the knight on f7 for an attack. With accurate defence Black usually comes out ahead.",
+  "noteTitle": "About the gambit",
+  "spotlight": "The knight sacrifice on f7. With accurate defence Black is better."
+ },
+ "72": {
+  "desc": "Black fianchettoes the bishop and waits for White to push the centre, then strikes it. A flexible hypermodern defence.",
+  "ideas": [
+   "Fianchetto and counter-strike",
+   "Flexible counterplay"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "73": {
+  "desc": "White plays f4 with the idea of e5 and a direct attack on the king. The sharpest and most popular line against the Pirc.",
+  "ideas": [
+   "The e5 break",
+   "A kingside attack"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "74": {
+  "desc": "Black delays the centre and fianchettoes the bishop, relying on a counter-strike against White's big centre.",
+  "ideas": [
+   "A hypermodern approach without ...d5",
+   "Counterplay in the centre"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "75": {
+  "desc": "Black seizes the centre at once with ...d5. A simple defence, but the queen comes out early and gets hit.",
+  "ideas": [
+   "An immediate ...d5",
+   "An early queen development"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "76": {
+  "desc": "After the exchange Black puts the queen on d5. It is active but can be harassed by White's pieces.",
+  "ideas": [
+   "The active d5 queen",
+   "Fast development for White"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "77": {
+  "desc": "Black wins the pawn back with the knight instead of developing the queen. A more modern and reliable approach.",
+  "ideas": [
+   "Recapturing with the knight",
+   "Quiet development"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "78": {
+  "desc": "Black sacrifices a pawn for quick development after 1.e4 d5 2.exd5 Nf6. A sharp surprise.",
+  "ideas": [
+   "A sacrifice for development",
+   "Counterplay in the centre"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "79": {
+  "desc": "Black provokes White into pushing the centre, then attacks it. A bold, hypermodern defence.",
+  "ideas": [
+   "Provoking the centre",
+   "Attack on the pawn chain"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "8": {
+  "desc": "Black develops the bishop to c5 with great speed, preparing ...d6 and active counterplay on the dark squares.",
+  "ideas": [
+   "Rapid bishop development",
+   "Counterplay along the a7-g1 diagonal"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "80": {
+  "desc": "White builds a giant centre of four pawns. Alekhine hits it with ...c5/...f6.",
+  "ideas": [
+   "A huge centre",
+   "A black attack on the chain"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "81": {
+  "desc": "Black develops the knight to c6, preparing ...e5 and controlling d4. A rare but solid defence.",
+  "ideas": [
+   "Control of d4",
+   "Preparing ...e5"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "82": {
+  "desc": "Black fianchettoes the bishop to b7 from below. An unusual, flexible defence with counterplay along the long diagonal.",
+  "ideas": [
+   "The b7 fianchetto",
+   "Counterplay along the diagonal"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "83": {
+  "desc": "Black sacrifices a pawn against 1.f4, going after the white king. A dangerous reply to Bird's Opening.",
+  "ideas": [
+   "A sacrifice for the attack",
+   "Pressure against f4"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "84": {
+  "desc": "White offers the c-pawn to seize the centre. Unlike the King's Gambit the pawn can almost always be won back — a flexible gambit.",
+  "ideas": [
+   "Seizing the centre",
+   "Control of the d5 point"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "85": {
+  "desc": "Black takes the pawn. White wins it back quickly with e3/Be3/Qa4 and enjoys easy development.",
+  "ideas": [
+   "The extra pawn does not last",
+   "Fast development for White"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "86": {
+  "desc": "The classical line: White returns the pawn and develops, while Black aims for ...c5 counterplay.",
+  "ideas": [
+   "Returning the pawn",
+   "Free piece play"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "87": {
+  "desc": "Black declines the pawn and reinforces d5 with ...e6. A fundamental, solid defence.",
+  "ideas": [
+   "Reinforcing d5",
+   "A sturdy structure"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "88": {
+  "desc": "The tabiya: Black develops and castles while White pressures along the half-open c-file. A classic of endgame strategy.",
+  "ideas": [
+   "A strong centre",
+   "Manoeuvring play"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "89": {
+  "desc": "Lasker's classical defence: Black plays ...h6 and ...Ne4, aiming to trade pieces and blunt White's pressure.",
+  "ideas": [
+   "Trading pieces after ...Ne4",
+   "A solid black position"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "9": {
+  "desc": "The Breyer Variation: Black reroutes the knight from c6 via b8 to d7, strengthening the centre and keeping flexibility.",
+  "ideas": [
+   "Knight reroute to d7",
+   "Control of the d5 square"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "90": {
+  "desc": "The Tartakower Defence: after Nf3, ...h6 and ...b6 Black prepares to develop the bishop to b7 and counterattack in the centre.",
+  "ideas": [
+   "The isolated d-pawn",
+   "Active pieces"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "91": {
+  "desc": "In the Semi-Tarrash Black strikes the centre with ...c5 and recaptures on d5 with the knight after the exchange.",
+  "ideas": [
+   "The ...c5 counter-strike",
+   "Isolated pawn plus activity"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "92": {
+  "desc": "Black supports d5 with ...c6 without blocking in the c8 bishop. A solid, healthy defence.",
+  "ideas": [
+   "Supporting d5 without blocking",
+   "A healthy structure"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "93": {
+  "desc": "An early exchange leads to symmetry and quick simplification. A calm, drawish line.",
+  "ideas": [
+   "A symmetrical structure",
+   "Little theory"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "94": {
+  "desc": "A mix of the Slav and the Queen's Gambit. It produces a dense structure with a huge amount of sharp branches.",
+  "ideas": [
+   "A dense structure",
+   "Sharp sidelines"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "95": {
+  "desc": "Black returns the pawn to gain activity and queenside counterplay. A classic of tournament practice.",
+  "ideas": [
+   "Counterplay with ...b5",
+   "Active pieces"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "96": {
+  "desc": "Botvinnik's sharpest branch: after 5.Bg5 dxc4 6.e4 b5 both sides enter a complex theoretical battle.",
+  "ideas": [
+   "A structure with c5/d5",
+   "Manoeuvring play"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "97": {
+  "desc": "The Moscow Variation: White trades the bishop on f6 and Black recaptures with the queen.",
+  "ideas": [
+   "The pin on f6",
+   "Tactics with sacrifices"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "98": {
+  "desc": "The Anti-Moscow Gambit: after 5.Bg5 h6 6.Bh4 White keeps the bishop and allows ...dxc4. A sharp fight for the initiative follows.",
+  "ideas": [
+   "Doubled f-pawns",
+   "A fight over the structure"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ },
+ "99": {
+  "desc": "An early ...a6 prepares ...b5 and flexible counterplay. The modern treatment of the Slav that champions love.",
+  "ideas": [
+   "Preparing ...b5",
+   "Flexible counterplay"
+  ],
+  "noteText": "",
+  "noteTitle": "",
+  "spotlight": ""
+ }
+}
