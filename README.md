@@ -133,4 +133,9 @@ python3 test_site.py
 
 ## Лицензия
 
-См. файл `LICENSE`. Шахматные названия и ECO-коды частично происходят из Lichess (CC0), код и тексты описаний — MIT.
+Два файла, потому что код и данные — разные вещи:
+
+- **`LICENSE` — MIT** для кода (`index.html`, `style.css`, `app.js`, скрипты, изображения интерфейса).
+- **`LICENSE.DATA` — CC BY 4.0** для базы `openings.json`: свободное переиспользование с указанием авторства.
+
+При перепечатке достаточно строки: «Ход конём — атлас шахматных дебютов, https://sngx.dpdns.org (код: MIT, данные: CC BY 4.0)». Названия и ECO-коды частично происходят из [lichess-org/chess-openings](https://github.com/lichess-org/chess-openings) (CC0).
