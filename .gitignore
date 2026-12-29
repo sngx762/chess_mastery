@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.zip
+*.log
+.DS_Store
+.pytest_cache/
+.mypy_cache/
+node_modules/
+screenshot-*.png
+tmp-*.png

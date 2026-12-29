@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f5f5f0" />
+    <meta
+      name="description"
+      content="Шахматные дебюты и варианты с ходами, ECO-кодами, пояснениями и интерактивной доской."
+    />
+    <meta property="og:title" content="Ход конём — атлас шахматных дебютов" />
+    <meta
+      property="og:description"
+      content="Изучайте шахматные дебюты по ходам, находите варианты и сохраняйте избранное."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Ход конём — атлас шахматных дебютов</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="#home" aria-label="Ход конём — на главную">
+          <span class="brand-mark" aria-hidden="true">♞</span>
+          <span>Ход конём <small>Шахматный атлас</small></span>
+        </a>
+        <nav class="navigation" aria-label="Основная навигация">
+          <a href="#catalog">Каталог</a>
+          <a href="#gambits">Гамбиты</a>
+          <button id="favoritesNav" type="button">
+            Избранное <span id="favCount">0</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="home" class="page">
+      <section class="hero" id="hero" aria-labelledby="pageTitle">
+        <div class="hero-copy">
+          <p class="hero-kicker">Шахматная библиотека</p>
+          <h1 id="pageTitle">Атлас шахматных <span>дебютов</span></h1>
+          <p class="hero-lead" id="introText">
+            Шахматные дебюты с ходами, ECO-кодами и пояснениями. Ищите варианты,
+            изучайте позиции и сохраняйте избранное.
+          </p>
+          <div class="hero-actions">
+            <a class="hero-button primary" href="#catalog">Открыть каталог</a>
+            <a class="hero-button secondary" href="#gambits">Гамбиты</a>
+          </div>
+          <div class="quick-links" aria-label="Популярные разделы">
+            <button type="button" data-quick="Лондон">
+              Лондонская система
+            </button>
+            <button type="button" data-quick="Каро-Канн">Каро-Канн</button>
+            <button type="button" data-quick="Ферзевый гамбит">
+              Ферзевый гамбит
+            </button>
+            <button type="button" data-quick="Сицилианская">
+              Сицилианская
+            </button>
+            <button type="button" data-quick="Alien и Martian">
+              Alien и Martian
+            </button>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="knight-area"></div>
+        </div>
+      </section>
+
+      <section class="gambit-band" id="gambits" aria-labelledby="gambitsTitle">
+        <div class="gambit-heading">
+          <div>
+            <h2 id="gambitsTitle">Гамбиты</h2>
+            <p>Жертва материала ради инициативы и атаки.</p>
+          </div>
+          <button type="button" id="showGambits">Все гамбиты</button>
+        </div>
+        <div class="gambit-strip" id="gambitStrip"></div>
+      </section>
+
+      <section class="catalog" id="catalog" aria-labelledby="catalogTitle">
+        <div class="catalog-heading">
+          <div>
+            <h2 id="catalogTitle">Каталог дебютов</h2>
+            <p>Выберите позицию, чтобы разобрать её по ходам.</p>
+          </div>
+        </div>
+
+        <div class="controls">
+          <label class="search">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <span class="sr-only">Поиск по каталогу</span>
+            <input
+              id="search"
+              type="search"
+              placeholder="Название, ход или код ECO"
+              autocomplete="off"
+            />
+            <kbd aria-hidden="true">/</kbd>
+          </label>
+          <label class="select-wrap">
+            <span class="sr-only">Сторона</span>
+            <select id="colorFilter">
+              <option value="">Любая сторона</option>
+              <option value="White">За белых</option>
+              <option value="Black">За чёрных</option>
+            </select>
+          </label>
+          <button
+            id="onlyFavorites"
+            class="favorites-filter"
+            type="button"
+            aria-pressed="false"
+          >
+            ♡ Избранное
+          </button>
+        </div>
+
+        <div class="chips" id="chips" aria-label="Разделы каталога"></div>
+        <div class="results-bar">
+          <span id="resultCount" aria-live="polite"></span>
+          <button id="reset" type="button">Сбросить фильтры</button>
+        </div>
+        <div id="cards" class="cards"></div>
+        <div id="empty" class="empty" hidden>
+          <h3>Ничего не найдено</h3>
+          <p>Попробуйте другое название или сбросьте фильтры.</p>
+          <button id="emptyReset" type="button">Показать все дебюты</button>
+        </div>
+        <div class="more-wrap">
+          <button id="loadMore" class="load-more" type="button">
+            Показать ещё
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span>Ход конём</span><span>Шахматные дебюты и варианты</span>
+      </div>
+    </footer>
+
+    <div id="modal" class="modal" hidden>
+      <div class="modal-backdrop" data-close></div>
+      <div
+        class="modal-panel"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modalTitle"
+      >
+        <button
+          class="modal-close"
+          type="button"
+          data-close
+          aria-label="Закрыть окно"
+        >
+          ×
+        </button>
+        <div class="modal-meta">
+          <span id="modalEco"></span><span id="modalCat"></span>
+        </div>
+        <div class="modal-layout">
+          <section class="board-side" aria-label="Доска и управление ходами">
+            <div class="board-heading">
+              <span>Позиция на доске</span><span id="moveLabel"></span>
+            </div>
+            <div
+              id="board"
+              class="board"
+              role="img"
+              aria-label="Шахматная доска"
+            ></div>
+            <div class="board-actions">
+              <button id="flipBoard" type="button" aria-pressed="false">
+                Повернуть доску
+              </button>
+              <span id="boardOrientation">Белые внизу</span>
+            </div>
+            <div class="board-controls" aria-label="Переход по ходам">
+              <button id="firstMove" type="button" aria-label="В начало">
+                |‹
+              </button>
+              <button id="prevMove" type="button" aria-label="Предыдущий ход">
+                ‹
+              </button>
+              <span id="moveCounter" aria-live="polite"></span>
+              <button id="nextMove" type="button" aria-label="Следующий ход">
+                ›
+              </button>
+              <button id="lastMove" type="button" aria-label="В конец">
+                ›|
+              </button>
+            </div>
+            <p class="board-hint">
+              Нажмите на ход ниже или используйте стрелки клавиатуры.
+            </p>
+          </section>
+          <section class="detail-side">
+            <h2 id="modalTitle"></h2>
+            <p id="modalEn" class="detail-en"></p>
+            <p id="modalDesc" class="modal-desc"></p>
+            <h3>Ходы</h3>
+            <div id="moveList" class="move-list" aria-label="Ходы дебюта"></div>
+            <h3>Основные идеи</h3>
+            <ul id="modalIdeas" class="ideas"></ul>
+            <div id="openingNote" class="opening-note" hidden></div>
+            <button id="modalFavorite" class="modal-fav" type="button">
+              В избранное
+            </button>
+          </section>
+        </div>
+      </div>
+    </div>
+    <script src="app.js" defer></script>
+  </body>
+</html>
